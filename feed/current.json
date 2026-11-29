@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T00:05:00Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T00:05:00Z",
   "pictures": [
     {
-      "id": "9906d8ca072841a3",
-      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
-      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "id": "c7387a8dfe2e1aae",
+      "title": "Wildlife photographers wearing a ghillie suit looking for red deers in",
+      "subtitle": "Wildlife Portrait \u2022 663 shaped regions \u2022 119 colours",
       "path": "picture-1",
       "source": {
-        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
-        "creator": "H. Zell",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-28/picture-1"
-    },
-    {
-      "id": "c726dcd1bf4e264a",
-      "title": "Wildlife photographers wearing a ghillie suit looking for red deers in",
-      "subtitle": "Wildlife Portrait \u2022 705 shaped regions \u2022 118 colours",
-      "path": "picture-2",
-      "source": {
-        "title": "Wildlife photographers wearing a ghillie suit looking for red deers in the Aletsch Forest Nature Reserve. Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence. Image set number 3 out of 6.",
+        "title": "Wildlife photographers wearing a ghillie suit looking for red deers in the Aletsch Forest Nature Reserve. Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence. Image set number 4 out of 6.",
         "creator": "Giles Laurent",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=142045148",
+        "pageUrl": "https://commons.wikimedia.org/?curid=142045362",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-28/picture-2"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-29/picture-1"
     },
     {
-      "id": "feb595ef73e5320f",
-      "title": "c",
-      "subtitle": "Big Cats \u2022 753 shaped regions \u2022 119 colours",
+      "id": "f5a5f5c154154ffa",
+      "title": "A monarch butterfly in the conservation area in Chapultepec Ecological",
+      "subtitle": "Garden Life \u2022 685 shaped regions \u2022 117 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "A monarch butterfly in the conservation area in Chapultepec Ecological Park, Cuernavaca City, Morelos, M\u00e9xico. The park has several conservation areas for butterflies, birds, iguanas, crocodiles and farm animals.",
+        "creator": "JathZamudio",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=73097347",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-29/picture-2"
+    },
+    {
+      "id": "6492efa4f3e50025",
+      "title": "Tiger and Indian Bullock, from Nature, by Edwin Landseer, engraved by ",
+      "subtitle": "Big Cats \u2022 734 shaped regions \u2022 120 colours",
       "path": "picture-3",
       "source": {
-        "title": "c",
+        "title": "Tiger and Indian Bullock, from Nature, by Edwin Landseer, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
         "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
         "license": "PUBLIC DOMAIN",
         "licenseUrl": "",
-        "pageUrl": "https://commons.wikimedia.org/?curid=43576198",
+        "pageUrl": "https://commons.wikimedia.org/?curid=44556603",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-28/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-29/picture-3"
     },
     {
-      "id": "512b14e2bcd3db60",
-      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
-      "subtitle": "Mountain Wildlife \u2022 683 shaped regions \u2022 119 colours",
+      "id": "78b07f66eff4f4af",
+      "title": "Forcipiger flavissimus Yellow Longnose Butterflyfish",
+      "subtitle": "Ocean Life \u2022 744 shaped regions \u2022 117 colours",
       "path": "picture-4",
       "source": {
-        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
-        "creator": "mark byzewski",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=159656321",
+        "title": "Forcipiger flavissimus Yellow Longnose Butterflyfish",
+        "creator": "Nhobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=27300158",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-28/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-29/picture-4"
     },
     {
-      "id": "23825ec9cc840cb2",
-      "title": "Mortality",
-      "subtitle": "Countryside \u2022 742 shaped regions \u2022 120 colours",
+      "id": "0f25238a5dcef0d2",
+      "title": "Nature reserve \u201cAm Enteborn\u201d, D\u00fclmen , North Rhine-Westphalia , German",
+      "subtitle": "Woodland Scene \u2022 652 shaped regions \u2022 118 colours",
       "path": "picture-5",
       "source": {
-        "title": "Mortality",
-        "creator": "jockrutherford from Owen Sound, ON",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=89137059",
+        "title": "Nature reserve \u201cAm Enteborn\u201d, D\u00fclmen , North Rhine-Westphalia , Germany The Am Enteborn nature reserve is located in the municipal area of D\u00fclmen in the M\u00fcnsterland region and is a small, ecologically valuable protected area. It is primarily a wetland and spring area with meadows, woodlands, and near-natural water structures. The name \u201cEnteborn\u201d refers to a spring or a water-rich area. Such wet locations provide habitat for amphibians, insects, and numerous bird species. Reed beds, tall forb communities, and some old tree stands are also typical features.",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=32837390",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-28/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-29/picture-5"
     }
   ]
 }
