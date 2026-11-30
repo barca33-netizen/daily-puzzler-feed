@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T00:05:00Z",
+  "pictures": [
+    {
+      "id": "4f5e932c9f66fe12",
+      "title": "This is a photo of a place that is recognized as a heritage site by th",
+      "subtitle": "Ocean Life \u2022 784 shaped regions \u2022 118 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "This is a photo of a place that is recognized as a heritage site by the Council for Conservation of Heritage Sites in Israel . The site's ID in Wiki Loves Monuments photographic competition is",
+        "creator": "\u05d8\u05dc \u05e9\u05de\u05e2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=72784453",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-1"
+    },
+    {
+      "id": "52871728f7b2f805",
+      "title": "Countryside and sheep near Burrenbridge, Dublin Road, Castlewellan, Co",
+      "subtitle": "Countryside \u2022 740 shaped regions \u2022 118 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Countryside and sheep near Burrenbridge, Dublin Road, Castlewellan, County Down, Northern Ireland, May 2010",
+        "creator": "Ardfern",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=10621062",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-2"
+    },
+    {
+      "id": "90ad7c5964d75256",
+      "title": "Blesbok ( Damaliscus pygargus phillipsi , foreground) and Impala ( Aep",
+      "subtitle": "Wildlife Portrait \u2022 737 shaped regions \u2022 117 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Blesbok ( Damaliscus pygargus phillipsi , foreground) and Impala ( Aepyceros melampus , background) in the Mlilwane Wildlife Sanctuary, Swaziland. Grazers are attracted to green grass that emerges after wildfires (or controlled burns). The buffalo thorn tree ( Ziziphus mucronata ) is sprouting its first foliage of the season.",
+        "creator": "Bernard Gagnon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=66101045",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-3"
+    },
+    {
+      "id": "41195b8e2dc614f2",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-4"
+    },
+    {
+      "id": "691603cc8eebcecf",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 754 shaped regions \u2022 119 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656144",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-5"
+    }
+  ]
+}
