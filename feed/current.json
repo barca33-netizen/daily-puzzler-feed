@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T00:05:00Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T00:05:00Z",
   "pictures": [
     {
-      "id": "4f5e932c9f66fe12",
-      "title": "This is a photo of a place that is recognized as a heritage site by th",
-      "subtitle": "Ocean Life \u2022 784 shaped regions \u2022 118 colours",
+      "id": "4c858031f491036e",
+      "title": "Golden anemone ( Condylactis aurantiaca ), Pistol Bay, Paphos, Cyprus.",
+      "subtitle": "Ocean Life \u2022 722 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "This is a photo of a place that is recognized as a heritage site by the Council for Conservation of Heritage Sites in Israel . The site's ID in Wiki Loves Monuments photographic competition is",
-        "creator": "\u05d8\u05dc \u05e9\u05de\u05e2",
+        "title": "Golden anemone ( Condylactis aurantiaca ), Pistol Bay, Paphos, Cyprus. This species of anemone is found only in the Mediterranean Sea in depths of up to 80 metres. The base is attached to a rock, stone or shell and the column immersed in sediment, usually sand or gravel, with only the oral disc and tentacles visible. The oral disc may reach 12 centimetres (4.7 in), the overall diameter with the tentacles spread out is around 30 centimetres (12 in) and each tentacle is around 8 centimetres (3 in) long, green to yellow in colour, and sometimes greyish. They often have bands of white and other colours, and purple tips.",
+        "creator": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=72784453",
+        "pageUrl": "https://commons.wikimedia.org/?curid=114333135",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-1"
     },
     {
-      "id": "52871728f7b2f805",
-      "title": "Countryside and sheep near Burrenbridge, Dublin Road, Castlewellan, Co",
-      "subtitle": "Countryside \u2022 740 shaped regions \u2022 118 colours",
+      "id": "c42c533f11c68147",
+      "title": "Bosque de animales del Octocoral ' 'Tripalea clavaria' '",
+      "subtitle": "Woodland Scene \u2022 771 shaped regions \u2022 120 colours",
       "path": "picture-2",
       "source": {
-        "title": "Countryside and sheep near Burrenbridge, Dublin Road, Castlewellan, County Down, Northern Ireland, May 2010",
-        "creator": "Ardfern",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=10621062",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-2"
-    },
-    {
-      "id": "90ad7c5964d75256",
-      "title": "Blesbok ( Damaliscus pygargus phillipsi , foreground) and Impala ( Aep",
-      "subtitle": "Wildlife Portrait \u2022 737 shaped regions \u2022 117 colours",
-      "path": "picture-3",
-      "source": {
-        "title": "Blesbok ( Damaliscus pygargus phillipsi , foreground) and Impala ( Aepyceros melampus , background) in the Mlilwane Wildlife Sanctuary, Swaziland. Grazers are attracted to green grass that emerges after wildfires (or controlled burns). The buffalo thorn tree ( Ziziphus mucronata ) is sprouting its first foliage of the season.",
-        "creator": "Bernard Gagnon",
+        "title": "Bosque de animales del Octocoral ' 'Tripalea clavaria' '",
+        "creator": "BravoGonzalo",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=66101045",
+        "pageUrl": "https://commons.wikimedia.org/?curid=193575460",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-2"
     },
     {
-      "id": "41195b8e2dc614f2",
-      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
-      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
-      "path": "picture-4",
-      "source": {
-        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
-        "creator": "H. Zell",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-4"
-    },
-    {
-      "id": "691603cc8eebcecf",
+      "id": "1c5ba29b76b285b1",
       "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
-      "subtitle": "Mountain Wildlife \u2022 754 shaped regions \u2022 119 colours",
-      "path": "picture-5",
+      "subtitle": "Mountain Wildlife \u2022 691 shaped regions \u2022 120 colours",
+      "path": "picture-3",
       "source": {
         "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
         "creator": "mark byzewski",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=159656144",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656167",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-11-30/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-3"
+    },
+    {
+      "id": "fb8a101fc3b9e7be",
+      "title": "Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly af",
+      "subtitle": "Big Cats \u2022 682 shaped regions \u2022 116 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
+        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=44556285",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-4"
+    },
+    {
+      "id": "ff12e15018ffe9fe",
+      "title": "A sheep skeleton on a meadow of the Entzia mountain range, possibly wo",
+      "subtitle": "Countryside \u2022 749 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "A sheep skeleton on a meadow of the Entzia mountain range, possibly work of vultures. \u00c1lava, Basque Country, Spain",
+        "creator": "Basotxerri",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=56693065",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-5"
     }
   ]
 }
