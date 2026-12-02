@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T00:05:00Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:05:00Z",
   "pictures": [
     {
-      "id": "4c858031f491036e",
-      "title": "Golden anemone ( Condylactis aurantiaca ), Pistol Bay, Paphos, Cyprus.",
-      "subtitle": "Ocean Life \u2022 722 shaped regions \u2022 120 colours",
+      "id": "f6a32390013b1b12",
+      "title": "Giant hawkfish ( Cirrhitus rivulatus ), Cabo San Lucas, Baja Californi",
+      "subtitle": "Ocean Life \u2022 681 shaped regions \u2022 119 colours",
       "path": "picture-1",
       "source": {
-        "title": "Golden anemone ( Condylactis aurantiaca ), Pistol Bay, Paphos, Cyprus. This species of anemone is found only in the Mediterranean Sea in depths of up to 80 metres. The base is attached to a rock, stone or shell and the column immersed in sediment, usually sand or gravel, with only the oral disc and tentacles visible. The oral disc may reach 12 centimetres (4.7 in), the overall diameter with the tentacles spread out is around 30 centimetres (12 in) and each tentacle is around 8 centimetres (3 in) long, green to yellow in colour, and sometimes greyish. They often have bands of white and other colours, and purple tips.",
+        "title": "Giant hawkfish ( Cirrhitus rivulatus ), Cabo San Lucas, Baja California, Mexico",
         "creator": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=114333135",
+        "pageUrl": "https://commons.wikimedia.org/?curid=164704467",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-1"
     },
     {
-      "id": "c42c533f11c68147",
-      "title": "Bosque de animales del Octocoral ' 'Tripalea clavaria' '",
-      "subtitle": "Woodland Scene \u2022 771 shaped regions \u2022 120 colours",
+      "id": "0b04047b672e5076",
+      "title": "_MG_3930",
+      "subtitle": "Countryside \u2022 711 shaped regions \u2022 120 colours",
       "path": "picture-2",
       "source": {
-        "title": "Bosque de animales del Octocoral ' 'Tripalea clavaria' '",
-        "creator": "BravoGonzalo",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=193575460",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-2"
-    },
-    {
-      "id": "1c5ba29b76b285b1",
-      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
-      "subtitle": "Mountain Wildlife \u2022 691 shaped regions \u2022 120 colours",
-      "path": "picture-3",
-      "source": {
-        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
-        "creator": "mark byzewski",
+        "title": "_MG_3930",
+        "creator": "Prefeitura de Olinda from Brasil",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=159656167",
+        "pageUrl": "https://commons.wikimedia.org/?curid=84128453",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-2"
     },
     {
-      "id": "fb8a101fc3b9e7be",
-      "title": "Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly af",
-      "subtitle": "Big Cats \u2022 682 shaped regions \u2022 116 colours",
+      "id": "093f93fdaa17de27",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-3"
+    },
+    {
+      "id": "86bb005865c4bd7b",
+      "title": "Great egret ( Ardea alba egretta ) with a California vole ( Microtus c",
+      "subtitle": "Wildlife Portrait \u2022 758 shaped regions \u2022 119 colours",
       "path": "picture-4",
       "source": {
-        "title": "Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
-        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
-        "license": "PUBLIC DOMAIN",
-        "licenseUrl": "",
-        "pageUrl": "https://commons.wikimedia.org/?curid=44556285",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-4"
-    },
-    {
-      "id": "ff12e15018ffe9fe",
-      "title": "A sheep skeleton on a meadow of the Entzia mountain range, possibly wo",
-      "subtitle": "Countryside \u2022 749 shaped regions \u2022 120 colours",
-      "path": "picture-5",
-      "source": {
-        "title": "A sheep skeleton on a meadow of the Entzia mountain range, possibly work of vultures. \u00c1lava, Basque Country, Spain",
-        "creator": "Basotxerri",
+        "title": "Great egret ( Ardea alba egretta ) with a California vole ( Microtus californicus ) in its beak at the Sacramento National Wildlife Refuge south of Willows, California",
+        "creator": "Frank Schulenburg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=56693065",
+        "pageUrl": "https://commons.wikimedia.org/?curid=113691169",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-01/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-4"
+    },
+    {
+      "id": "3a1cb2eef4243e47",
+      "title": "Sunrise in morning mist near D\u00fclmen (H\u00fclstener Stra\u00dfe), North Rhine-We",
+      "subtitle": "Woodland Scene \u2022 776 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Sunrise in morning mist near D\u00fclmen (H\u00fclstener Stra\u00dfe), North Rhine-Westphalia , Germany",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=30298411",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-5"
     }
   ]
 }

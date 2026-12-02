@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:05:00Z",
+  "pictures": [
+    {
+      "id": "f6a32390013b1b12",
+      "title": "Giant hawkfish ( Cirrhitus rivulatus ), Cabo San Lucas, Baja Californi",
+      "subtitle": "Ocean Life \u2022 681 shaped regions \u2022 119 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Giant hawkfish ( Cirrhitus rivulatus ), Cabo San Lucas, Baja California, Mexico",
+        "creator": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=164704467",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-1"
+    },
+    {
+      "id": "0b04047b672e5076",
+      "title": "_MG_3930",
+      "subtitle": "Countryside \u2022 711 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "_MG_3930",
+        "creator": "Prefeitura de Olinda from Brasil",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=84128453",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-2"
+    },
+    {
+      "id": "093f93fdaa17de27",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-3"
+    },
+    {
+      "id": "86bb005865c4bd7b",
+      "title": "Great egret ( Ardea alba egretta ) with a California vole ( Microtus c",
+      "subtitle": "Wildlife Portrait \u2022 758 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Great egret ( Ardea alba egretta ) with a California vole ( Microtus californicus ) in its beak at the Sacramento National Wildlife Refuge south of Willows, California",
+        "creator": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=113691169",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-4"
+    },
+    {
+      "id": "3a1cb2eef4243e47",
+      "title": "Sunrise in morning mist near D\u00fclmen (H\u00fclstener Stra\u00dfe), North Rhine-We",
+      "subtitle": "Woodland Scene \u2022 776 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Sunrise in morning mist near D\u00fclmen (H\u00fclstener Stra\u00dfe), North Rhine-Westphalia , Germany",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=30298411",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-02/picture-5"
+    }
+  ]
+}
