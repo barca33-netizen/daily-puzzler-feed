@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:05:00Z",
+  "pictures": [
+    {
+      "id": "7fdab9d5dacae701",
+      "title": "500px provided description: Fauna of The Iguazu Falls [#birds ,#bird ,",
+      "subtitle": "Tropical Nature \u2022 735 shaped regions \u2022 119 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "500px provided description: Fauna of The Iguazu Falls [#birds ,#bird ,#animals ,#beautiful ,#animal ,#elegant ,#wildlife ,#dancing ,#tropical ,#exotic ,#exquisite]",
+        "creator": "Alicia Gonzo",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=71701695",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-04/picture-1"
+    },
+    {
+      "id": "0b1723b98584db01",
+      "title": "Great egret ( Ardea alba egretta ) with a California vole ( Microtus c",
+      "subtitle": "Wildlife Portrait \u2022 758 shaped regions \u2022 119 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Great egret ( Ardea alba egretta ) with a California vole ( Microtus californicus ) in its beak at the Sacramento National Wildlife Refuge south of Willows, California",
+        "creator": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=113691169",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-04/picture-2"
+    },
+    {
+      "id": "d563d36bb7a6c5d6",
+      "title": "Willan's chromodoris ( Chromodoris willani ), Anilao, Philippines. Thi",
+      "subtitle": "Ocean Life \u2022 743 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Willan's chromodoris ( Chromodoris willani ), Anilao, Philippines. This 5 centimetres (2.0 in)-long nudibranch can be found in the Western Pacific Ocean and feeds, like many other nudibranchs, on sponges.",
+        "creator": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=149162772",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-04/picture-3"
+    },
+    {
+      "id": "7ceac1a1f15431f4",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 763 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656170",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-04/picture-4"
+    },
+    {
+      "id": "b233c7bd0dba0355",
+      "title": "Teitl Cymraeg/Welsh title: Carw marw wedi ei stwffio, mewn coedwig Ffo",
+      "subtitle": "Woodland Scene \u2022 763 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Teitl Cymraeg/Welsh title: Carw marw wedi ei stwffio, mewn coedwig Ffotograffydd/Photographer: John Dillwyn Llewelyn (1810-1882) Nodyn/Note: A similar photo, but with the stag at a different angle, was exhibited in the Photographic Society of London exhibition No 662 in 1857. Dyddiad/Date: Probably taken 25 June 1856 (date of the previously mentioned image). Cyfrwng/Medium: Print probably taken from an oxymel negative. Cyfeiriad/Reference: dil00021 (pb08732/10) Rhif cofnod / Record no.: 3590003 Rhagor o wybodaeth am Ffotograffiaeth Gynnar Abertawe yn Llyfrgell Genedlaethol Cymru More information about Early Swansea Photography at the National Library of Wales",
+        "creator": "Llyfrgell Genedlaethol Cymru / The National Library of Wales from Wales/Cymru",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=38812525",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-04/picture-5"
+    }
+  ]
+}
