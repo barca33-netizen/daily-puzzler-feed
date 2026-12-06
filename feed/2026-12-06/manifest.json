@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T00:05:00Z",
+  "pictures": [
+    {
+      "id": "a79c0b4c6834910b",
+      "title": "An animal enclosure in the forest",
+      "subtitle": "Woodland Scene \u2022 764 shaped regions \u2022 119 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "An animal enclosure in the forest",
+        "creator": "James T M Towill",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=153762178",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-1"
+    },
+    {
+      "id": "5a75f9dc7def9f38",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 763 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656170",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-2"
+    },
+    {
+      "id": "4bed7378c89f4e4a",
+      "title": "Callyspongia vaginalis , Branching Vase Sponge - pink variation.",
+      "subtitle": "Ocean Life \u2022 747 shaped regions \u2022 117 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Callyspongia vaginalis , Branching Vase Sponge - pink variation.",
+        "creator": "Nhobgood ( talk ) Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11448906",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-3"
+    },
+    {
+      "id": "0b76dad55a18b34f",
+      "title": "Lioness and Bitch from Cross's Menagerie, by Edwin Landseer, engraved ",
+      "subtitle": "Big Cats \u2022 751 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Lioness and Bitch from Cross's Menagerie, by Edwin Landseer, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
+        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=44556557",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-4"
+    },
+    {
+      "id": "2296082bd2c78eeb",
+      "title": "Front garden with animal hutch, and view of Shipley in the distance, a",
+      "subtitle": "Countryside \u2022 661 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Front garden with animal hutch, and view of Shipley in the distance, at Bracken Hall Countryside Centre and Museum, Baildon, West Yorkshire , England .",
+        "creator": "Linda Spashett Storye book",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=6920442",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-5"
+    }
+  ]
+}
