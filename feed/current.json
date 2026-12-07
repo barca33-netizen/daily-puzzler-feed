@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T00:05:00Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T00:05:00Z",
   "pictures": [
     {
-      "id": "a79c0b4c6834910b",
-      "title": "An animal enclosure in the forest",
-      "subtitle": "Woodland Scene \u2022 764 shaped regions \u2022 119 colours",
+      "id": "f40cbd3be59d87e9",
+      "title": "Front of a giant manta ray ( Manta birostris ) filter feeding. These h",
+      "subtitle": "Ocean Life \u2022 758 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "An animal enclosure in the forest",
-        "creator": "James T M Towill",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=153762178",
+        "title": "Front of a giant manta ray ( Manta birostris ) filter feeding. These huge animals (with a wingspan of up to 7 meters) swim in the strong current slowly flapping their 'wings' (pectoral fins) with amazing elegance. Raja Ampat , Southwest Papua , Indonesia .",
+        "creator": "Arturo de Frias Marques",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=35740544",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-07/picture-1"
     },
     {
-      "id": "5a75f9dc7def9f38",
+      "id": "426fb7f691d89cb2",
       "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
-      "subtitle": "Mountain Wildlife \u2022 763 shaped regions \u2022 120 colours",
+      "subtitle": "Mountain Wildlife \u2022 750 shaped regions \u2022 120 colours",
       "path": "picture-2",
       "source": {
         "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
         "creator": "mark byzewski",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=159656170",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656149",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-2"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-07/picture-2"
     },
     {
-      "id": "4bed7378c89f4e4a",
-      "title": "Callyspongia vaginalis , Branching Vase Sponge - pink variation.",
-      "subtitle": "Ocean Life \u2022 747 shaped regions \u2022 117 colours",
+      "id": "981db3f165350985",
+      "title": "Wildlife photographer wearing a ghillie suit . Some wild animals (such",
+      "subtitle": "Wildlife Portrait \u2022 744 shaped regions \u2022 120 colours",
       "path": "picture-3",
       "source": {
-        "title": "Callyspongia vaginalis , Branching Vase Sponge - pink variation.",
-        "creator": "Nhobgood ( talk ) Nick Hobgood",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=11448906",
+        "title": "Wildlife photographer wearing a ghillie suit . Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence.Photography captured by Giles Laurent",
+        "creator": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=141790869",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-07/picture-3"
     },
     {
-      "id": "0b76dad55a18b34f",
-      "title": "Lioness and Bitch from Cross's Menagerie, by Edwin Landseer, engraved ",
-      "subtitle": "Big Cats \u2022 751 shaped regions \u2022 120 colours",
+      "id": "1f0d68dde95753c7",
+      "title": "Caldera de Taruriente National Park , La Palma , Canary Islands ( Spai",
+      "subtitle": "Woodland Scene \u2022 757 shaped regions \u2022 117 colours",
       "path": "picture-4",
       "source": {
-        "title": "Lioness and Bitch from Cross's Menagerie, by Edwin Landseer, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
-        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
-        "license": "PUBLIC DOMAIN",
-        "licenseUrl": "",
-        "pageUrl": "https://commons.wikimedia.org/?curid=44556557",
+        "title": "Caldera de Taruriente National Park , La Palma , Canary Islands ( Spain ).",
+        "creator": "Luc Viatour",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/?curid=134211",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-07/picture-4"
     },
     {
-      "id": "2296082bd2c78eeb",
-      "title": "Front garden with animal hutch, and view of Shipley in the distance, a",
-      "subtitle": "Countryside \u2022 661 shaped regions \u2022 120 colours",
+      "id": "11076067cd8db717",
+      "title": "dead animal",
+      "subtitle": "Countryside \u2022 653 shaped regions \u2022 120 colours",
       "path": "picture-5",
       "source": {
-        "title": "Front garden with animal hutch, and view of Shipley in the distance, at Bracken Hall Countryside Centre and Museum, Baildon, West Yorkshire , England .",
-        "creator": "Linda Spashett Storye book",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=6920442",
+        "title": "dead animal",
+        "creator": "Sebastian Nizan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=53627243",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-06/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-07/picture-5"
     }
   ]
 }
