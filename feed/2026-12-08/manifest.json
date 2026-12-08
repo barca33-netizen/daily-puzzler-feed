@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T00:05:00Z",
+  "pictures": [
+    {
+      "id": "f06836beefbce3ee",
+      "title": "Callyspongia vaginalis , Branching Vase Sponge - pink variation.",
+      "subtitle": "Ocean Life \u2022 747 shaped regions \u2022 117 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Callyspongia vaginalis , Branching Vase Sponge - pink variation.",
+        "creator": "Nhobgood ( talk ) Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11448906",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-08/picture-1"
+    },
+    {
+      "id": "ea21af733d46f91d",
+      "title": "Lioness and Bitch from Cross's Menagerie, by Edwin Landseer, engraved ",
+      "subtitle": "Big Cats \u2022 751 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Lioness and Bitch from Cross's Menagerie, by Edwin Landseer, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
+        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=44556557",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-08/picture-2"
+    },
+    {
+      "id": "0991edbef7b2ad0c",
+      "title": "Wildlife at Lake Manyara National Park, Tanzania, Africa. Zebras and o",
+      "subtitle": "Wildlife Portrait \u2022 706 shaped regions \u2022 113 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Wildlife at Lake Manyara National Park, Tanzania, Africa. Zebras and other species are in abundance at Lake Manyara.",
+        "creator": "Gaurav Pandit",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=4205814",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-08/picture-3"
+    },
+    {
+      "id": "a18ed3c55e9139ee",
+      "title": "Animal feeders near Hill Top Farm",
+      "subtitle": "Countryside \u2022 742 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Animal feeders near Hill Top Farm",
+        "creator": "Derek Harper",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=107438492",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-08/picture-4"
+    },
+    {
+      "id": "f136767c55b688ea",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-08/picture-5"
+    }
+  ]
+}
