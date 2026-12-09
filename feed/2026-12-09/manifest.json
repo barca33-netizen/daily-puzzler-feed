@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T00:05:00Z",
+  "pictures": [
+    {
+      "id": "2a24bfede4fddd42",
+      "title": "Four dogs trotting in the countryside of Don Det , Si Phan Don , Laos ",
+      "subtitle": "Countryside \u2022 732 shaped regions \u2022 118 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Four dogs trotting in the countryside of Don Det , Si Phan Don , Laos , at golden hour . Green landscape with trees, wooden houses and heavy clouds in the sky.",
+        "creator": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=93138312",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-09/picture-1"
+    },
+    {
+      "id": "61650f216491a70a",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 667 shaped regions \u2022 119 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656132",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-09/picture-2"
+    },
+    {
+      "id": "1c65c37eea4b1b9b",
+      "title": "Tiger and Indian Bullock, from Nature, by Edwin Landseer, engraved by ",
+      "subtitle": "Big Cats \u2022 734 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Tiger and Indian Bullock, from Nature, by Edwin Landseer, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
+        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=44556603",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-09/picture-3"
+    },
+    {
+      "id": "78e2ceafaaff1885",
+      "title": "Golden anemone ( Condylactis aurantiaca ), Pistol Bay, Paphos, Cyprus.",
+      "subtitle": "Ocean Life \u2022 722 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Golden anemone ( Condylactis aurantiaca ), Pistol Bay, Paphos, Cyprus. This species of anemone is found only in the Mediterranean Sea in depths of up to 80 metres. The base is attached to a rock, stone or shell and the column immersed in sediment, usually sand or gravel, with only the oral disc and tentacles visible. The oral disc may reach 12 centimetres (4.7 in), the overall diameter with the tentacles spread out is around 30 centimetres (12 in) and each tentacle is around 8 centimetres (3 in) long, green to yellow in colour, and sometimes greyish. They often have bands of white and other colours, and purple tips.",
+        "creator": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=114333135",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-09/picture-4"
+    },
+    {
+      "id": "227a9063236465d7",
+      "title": "Lepidoptera",
+      "subtitle": "Garden Life \u2022 742 shaped regions \u2022 118 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Lepidoptera",
+        "creator": "lwolfartist",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=134035322",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-09/picture-5"
+    }
+  ]
+}
