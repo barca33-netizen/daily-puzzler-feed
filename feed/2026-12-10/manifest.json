@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T00:05:00Z",
+  "pictures": [
+    {
+      "id": "34abd975ea1612a2",
+      "title": "Front garden with animal hutch, and view of Shipley in the distance, a",
+      "subtitle": "Countryside \u2022 661 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Front garden with animal hutch, and view of Shipley in the distance, at Bracken Hall Countryside Centre and Museum, Baildon, West Yorkshire , England .",
+        "creator": "Linda Spashett Storye book",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=6920442",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-1"
+    },
+    {
+      "id": "477ed85b02e60ffb",
+      "title": "Lepidoptera",
+      "subtitle": "Garden Life \u2022 707 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Lepidoptera",
+        "creator": "lwolfartist",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=134035286",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-2"
+    },
+    {
+      "id": "2452c63a73ded0fa",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 686 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656281",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-3"
+    },
+    {
+      "id": "cbc81caab26fd75a",
+      "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u4e18",
+      "subtitle": "Woodland Scene \u2022 750 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u4e18",
+        "creator": "\u305d\u3089\u307f\u307f (Soramimi)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=40018358",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-4"
+    },
+    {
+      "id": "7b3cf455e8f8f631",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-5"
+    }
+  ]
+}
