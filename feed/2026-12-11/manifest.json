@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T00:05:00Z",
+  "pictures": [
+    {
+      "id": "f47143e330dd6bf3",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-1"
+    },
+    {
+      "id": "fd8c6122135fc9ca",
+      "title": "Nature reserve \u201cRoruper Holz\u201d (COE-045) in the Hanrorup hamlet near Ro",
+      "subtitle": "Woodland Scene \u2022 753 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Nature reserve \u201cRoruper Holz\u201d (COE-045) in the Hanrorup hamlet near Rorup, D\u00fclmen , North Rhine-Westphalia , Germany The Roruper Holz nature reserve is located in the Rorup district of the town of D\u00fclmen in the M\u00fcnsterland region. It is a near-natural forest area with old trees, wetlands, and structurally rich forest edges. Typical features include oak and beech trees, as well as small streams and pools that provide habitats for amphibians, insects, and numerous bird species. Deadwood areas promote biodiversity and are particularly valuable from an ecological perspective.",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=105559307",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-2"
+    },
+    {
+      "id": "aaffe82c4f852c08",
+      "title": "Grey Crowned Crane, Balearica regulorum . Martin Mere, Lancashire, UK",
+      "subtitle": "Wildlife Portrait \u2022 733 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Grey Crowned Crane, Balearica regulorum . Martin Mere, Lancashire, UK",
+        "creator": "Francis C. Franklin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=31977537",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-3"
+    },
+    {
+      "id": "2c52ee3d2d012e17",
+      "title": "Beaded sea anemone ( Heteractis aurora ), Ad Dimaniyat Islands, Oman",
+      "subtitle": "Ocean Life \u2022 738 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Beaded sea anemone ( Heteractis aurora ), Ad Dimaniyat Islands, Oman",
+        "creator": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=151812136",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-4"
+    },
+    {
+      "id": "4cab53632fe3275b",
+      "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down,",
+      "subtitle": "Countryside \u2022 711 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down, Northern Ireland, May 2010",
+        "creator": "Ardfern",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=10719874",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-5"
+    }
+  ]
+}

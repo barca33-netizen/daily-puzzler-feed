@@ -1,73 +1,13 @@
 {
   "schema": 1,
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T00:05:00Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T00:05:00Z",
   "pictures": [
     {
-      "id": "34abd975ea1612a2",
-      "title": "Front garden with animal hutch, and view of Shipley in the distance, a",
-      "subtitle": "Countryside \u2022 661 shaped regions \u2022 120 colours",
-      "path": "picture-1",
-      "source": {
-        "title": "Front garden with animal hutch, and view of Shipley in the distance, at Bracken Hall Countryside Centre and Museum, Baildon, West Yorkshire , England .",
-        "creator": "Linda Spashett Storye book",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=6920442",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-1"
-    },
-    {
-      "id": "477ed85b02e60ffb",
-      "title": "Lepidoptera",
-      "subtitle": "Garden Life \u2022 707 shaped regions \u2022 120 colours",
-      "path": "picture-2",
-      "source": {
-        "title": "Lepidoptera",
-        "creator": "lwolfartist",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=134035286",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-2"
-    },
-    {
-      "id": "2452c63a73ded0fa",
-      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
-      "subtitle": "Mountain Wildlife \u2022 686 shaped regions \u2022 120 colours",
-      "path": "picture-3",
-      "source": {
-        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
-        "creator": "mark byzewski",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=159656281",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-3"
-    },
-    {
-      "id": "cbc81caab26fd75a",
-      "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u4e18",
-      "subtitle": "Woodland Scene \u2022 750 shaped regions \u2022 119 colours",
-      "path": "picture-4",
-      "source": {
-        "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u4e18",
-        "creator": "\u305d\u3089\u307f\u307f (Soramimi)",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=40018358",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-4"
-    },
-    {
-      "id": "7b3cf455e8f8f631",
+      "id": "f47143e330dd6bf3",
       "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
       "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
-      "path": "picture-5",
+      "path": "picture-1",
       "source": {
         "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
         "creator": "H. Zell",
@@ -76,7 +16,67 @@
         "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-10/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-1"
+    },
+    {
+      "id": "fd8c6122135fc9ca",
+      "title": "Nature reserve \u201cRoruper Holz\u201d (COE-045) in the Hanrorup hamlet near Ro",
+      "subtitle": "Woodland Scene \u2022 753 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Nature reserve \u201cRoruper Holz\u201d (COE-045) in the Hanrorup hamlet near Rorup, D\u00fclmen , North Rhine-Westphalia , Germany The Roruper Holz nature reserve is located in the Rorup district of the town of D\u00fclmen in the M\u00fcnsterland region. It is a near-natural forest area with old trees, wetlands, and structurally rich forest edges. Typical features include oak and beech trees, as well as small streams and pools that provide habitats for amphibians, insects, and numerous bird species. Deadwood areas promote biodiversity and are particularly valuable from an ecological perspective.",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=105559307",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-2"
+    },
+    {
+      "id": "aaffe82c4f852c08",
+      "title": "Grey Crowned Crane, Balearica regulorum . Martin Mere, Lancashire, UK",
+      "subtitle": "Wildlife Portrait \u2022 733 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Grey Crowned Crane, Balearica regulorum . Martin Mere, Lancashire, UK",
+        "creator": "Francis C. Franklin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=31977537",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-3"
+    },
+    {
+      "id": "2c52ee3d2d012e17",
+      "title": "Beaded sea anemone ( Heteractis aurora ), Ad Dimaniyat Islands, Oman",
+      "subtitle": "Ocean Life \u2022 738 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Beaded sea anemone ( Heteractis aurora ), Ad Dimaniyat Islands, Oman",
+        "creator": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=151812136",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-4"
+    },
+    {
+      "id": "4cab53632fe3275b",
+      "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down,",
+      "subtitle": "Countryside \u2022 711 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down, Northern Ireland, May 2010",
+        "creator": "Ardfern",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=10719874",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-5"
     }
   ]
 }
