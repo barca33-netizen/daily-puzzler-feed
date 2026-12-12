@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T00:05:00Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T00:05:00Z",
   "pictures": [
     {
-      "id": "f47143e330dd6bf3",
-      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
-      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "id": "df7a58b57f83ac6c",
+      "title": "Skeleton - Animals in the park are not fed, so large cats feed on zebr",
+      "subtitle": "Countryside \u2022 736 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
-        "creator": "H. Zell",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "title": "Skeleton - Animals in the park are not fed, so large cats feed on zebras and other animals",
+        "creator": "Jorge L\u00e1scar from Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=31951841",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-1"
     },
     {
-      "id": "fd8c6122135fc9ca",
-      "title": "Nature reserve \u201cRoruper Holz\u201d (COE-045) in the Hanrorup hamlet near Ro",
-      "subtitle": "Woodland Scene \u2022 753 shaped regions \u2022 120 colours",
+      "id": "a06bbf834183a817",
+      "title": "Cyphoma signatum (Fingerprint Cowry \u2013 Haiti)",
+      "subtitle": "Ocean Life \u2022 648 shaped regions \u2022 120 colours",
       "path": "picture-2",
       "source": {
-        "title": "Nature reserve \u201cRoruper Holz\u201d (COE-045) in the Hanrorup hamlet near Rorup, D\u00fclmen , North Rhine-Westphalia , Germany The Roruper Holz nature reserve is located in the Rorup district of the town of D\u00fclmen in the M\u00fcnsterland region. It is a near-natural forest area with old trees, wetlands, and structurally rich forest edges. Typical features include oak and beech trees, as well as small streams and pools that provide habitats for amphibians, insects, and numerous bird species. Deadwood areas promote biodiversity and are particularly valuable from an ecological perspective.",
-        "creator": "Dietmar Rabich",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=105559307",
+        "title": "Cyphoma signatum (Fingerprint Cowry \u2013 Haiti)",
+        "creator": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11462822",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-2"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-2"
     },
     {
-      "id": "aaffe82c4f852c08",
-      "title": "Grey Crowned Crane, Balearica regulorum . Martin Mere, Lancashire, UK",
-      "subtitle": "Wildlife Portrait \u2022 733 shaped regions \u2022 119 colours",
+      "id": "14ac4b713ec35731",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 761 shaped regions \u2022 120 colours",
       "path": "picture-3",
       "source": {
-        "title": "Grey Crowned Crane, Balearica regulorum . Martin Mere, Lancashire, UK",
-        "creator": "Francis C. Franklin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=31977537",
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656188",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-3"
     },
     {
-      "id": "2c52ee3d2d012e17",
-      "title": "Beaded sea anemone ( Heteractis aurora ), Ad Dimaniyat Islands, Oman",
-      "subtitle": "Ocean Life \u2022 738 shaped regions \u2022 119 colours",
+      "id": "3de0c5332e4385c1",
+      "title": "Animal tracks on the Oak Ridge Trail at Capen Hill Nature Sanctuary, t",
+      "subtitle": "Wildlife Portrait \u2022 730 shaped regions \u2022 119 colours",
       "path": "picture-4",
       "source": {
-        "title": "Beaded sea anemone ( Heteractis aurora ), Ad Dimaniyat Islands, Oman",
-        "creator": "Diego Delso",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=151812136",
+        "title": "Animal tracks on the Oak Ridge Trail at Capen Hill Nature Sanctuary, the morning after a snowfall",
+        "creator": "Peter Cooper Jr.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/?curid=177745466",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-4"
     },
     {
-      "id": "4cab53632fe3275b",
-      "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down,",
-      "subtitle": "Countryside \u2022 711 shaped regions \u2022 120 colours",
+      "id": "d5c9a9502cd0f3c1",
+      "title": "Bosque de animales marinos formado por ascidias coloniales.",
+      "subtitle": "Woodland Scene \u2022 761 shaped regions \u2022 117 colours",
       "path": "picture-5",
       "source": {
-        "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down, Northern Ireland, May 2010",
-        "creator": "Ardfern",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=10719874",
+        "title": "Bosque de animales marinos formado por ascidias coloniales.",
+        "creator": "BravoGonzalo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=193574934",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-11/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-5"
     }
   ]
 }

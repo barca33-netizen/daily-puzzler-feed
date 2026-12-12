@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T00:05:00Z",
+  "pictures": [
+    {
+      "id": "df7a58b57f83ac6c",
+      "title": "Skeleton - Animals in the park are not fed, so large cats feed on zebr",
+      "subtitle": "Countryside \u2022 736 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Skeleton - Animals in the park are not fed, so large cats feed on zebras and other animals",
+        "creator": "Jorge L\u00e1scar from Australia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=31951841",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-1"
+    },
+    {
+      "id": "a06bbf834183a817",
+      "title": "Cyphoma signatum (Fingerprint Cowry \u2013 Haiti)",
+      "subtitle": "Ocean Life \u2022 648 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Cyphoma signatum (Fingerprint Cowry \u2013 Haiti)",
+        "creator": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11462822",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-2"
+    },
+    {
+      "id": "14ac4b713ec35731",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 761 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656188",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-3"
+    },
+    {
+      "id": "3de0c5332e4385c1",
+      "title": "Animal tracks on the Oak Ridge Trail at Capen Hill Nature Sanctuary, t",
+      "subtitle": "Wildlife Portrait \u2022 730 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Animal tracks on the Oak Ridge Trail at Capen Hill Nature Sanctuary, the morning after a snowfall",
+        "creator": "Peter Cooper Jr.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/?curid=177745466",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-4"
+    },
+    {
+      "id": "d5c9a9502cd0f3c1",
+      "title": "Bosque de animales marinos formado por ascidias coloniales.",
+      "subtitle": "Woodland Scene \u2022 761 shaped regions \u2022 117 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Bosque de animales marinos formado por ascidias coloniales.",
+        "creator": "BravoGonzalo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=193574934",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-12/picture-5"
+    }
+  ]
+}
