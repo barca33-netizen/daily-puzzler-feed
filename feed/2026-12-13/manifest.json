@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T00:05:00Z",
+  "pictures": [
+    {
+      "id": "8b037cb36737b17b",
+      "title": "I did not know where to put some animals that got on a picture from a ",
+      "subtitle": "Countryside \u2022 753 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "I did not know where to put some animals that got on a picture from a 1994 visit, but someone provided me with a gallery to put them.",
+        "creator": "Dosseman",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=91973639",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-13/picture-1"
+    },
+    {
+      "id": "c3079a6fa44b9caf",
+      "title": "PADI Discover Scuba Diving in St. Croix, US Virgin Islands with N2theB",
+      "subtitle": "Ocean Life \u2022 748 shaped regions \u2022 119 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "PADI Discover Scuba Diving in St. Croix, US Virgin Islands with N2theBlue Scuba Diving",
+        "creator": "Summitandbeach",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=42295587",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-13/picture-2"
+    },
+    {
+      "id": "e34f04ed9650b84a",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 778 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656419",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-13/picture-3"
+    },
+    {
+      "id": "5785ad98ec8519bc",
+      "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+      "subtitle": "Tropical Nature \u2022 734 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Burrowing Owl; Guinate Tropical Park, Guinate, Lanzarote, Spain.",
+        "creator": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=19611878",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-13/picture-4"
+    },
+    {
+      "id": "c9f323c8f78190a2",
+      "title": "Lepidoptera",
+      "subtitle": "Garden Life \u2022 700 shaped regions \u2022 118 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Lepidoptera",
+        "creator": "lwolfartist",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=134035213",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-13/picture-5"
+    }
+  ]
+}
