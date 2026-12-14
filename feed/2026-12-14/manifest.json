@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T00:05:00Z",
+  "pictures": [
+    {
+      "id": "f5469065cf7578c9",
+      "title": "Bilberry bush ( Vaccinium myrtillus ) and mixed mosses the ravine in G",
+      "subtitle": "Woodland Scene \u2022 680 shaped regions \u2022 118 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Bilberry bush ( Vaccinium myrtillus ) and mixed mosses the ravine in Gullmarsskogen Nature Reserve, Lysekil Municipality , Sweden. The image is focus stacked from six photos.",
+        "creator": "W.carter",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/?curid=69136212",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-14/picture-1"
+    },
+    {
+      "id": "882176edeb2747dc",
+      "title": "Image of an ice wall and the ocean floor adjacent to remote-controlled",
+      "subtitle": "Ocean Life \u2022 767 shaped regions \u2022 118 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Image of an ice wall and the ocean floor adjacent to remote-controlled photographic equipment at Explorer's Cove, New Harbor, McMurdo Sound. An underwater camera is connected by cable to onshore facilities, which upload images to the Internet via radio signals. main visible species : the antarctic scallop ( Adamussium colbecki ) the common antarctic sea urchin ( Sterechinus neumayeri ) a stalk-like bush sponge ( Homaxinella balfourensis ) a brittlestar ( Ophionotus victoriae ) seaspiders ( Colossendeis sp. )",
+        "creator": "NSF/USAP photo by Steve Clabuesch; uploaded by en:User:Fishdecoy",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=1815140",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-14/picture-2"
+    },
+    {
+      "id": "4a89e56738d91e55",
+      "title": "Blue Lake in Aoraki/Mount Cook National Park in the South Island, New ",
+      "subtitle": "Mountain Wildlife \u2022 742 shaped regions \u2022 115 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Blue Lake in Aoraki/Mount Cook National Park in the South Island, New Zealand.",
+        "creator": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=64790035",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-14/picture-3"
+    },
+    {
+      "id": "41e816f6a76c15d9",
+      "title": "Wildlife photographer wearing a ghillie suit . Some wild animals (such",
+      "subtitle": "Wildlife Portrait \u2022 744 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Wildlife photographer wearing a ghillie suit . Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence.Photography captured by Giles Laurent",
+        "creator": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=141790869",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-14/picture-4"
+    },
+    {
+      "id": "b703eddc5554c67d",
+      "title": "Rainbow over Washfold, North Yorkshire",
+      "subtitle": "Countryside \u2022 776 shaped regions \u2022 116 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Rainbow over Washfold, North Yorkshire",
+        "creator": "Kreuzschnabel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=31080984",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-14/picture-5"
+    }
+  ]
+}

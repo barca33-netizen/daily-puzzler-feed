@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build five CC0/public-domain colour-by-number puzzles from Openverse."""
+"""Build five colour-by-number puzzles from licensed Wikimedia Commons images."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import json
 import random
 import re
 import shutil
+import tempfile
 from datetime import date
 from pathlib import Path
 
@@ -36,6 +37,26 @@ TOPICS = [
 ]
 
 
+# Category browsing does not depend on Commons' CirrusSearch backend.
+FALLBACK_CATEGORIES = {
+    "Woodland Scene": "Featured pictures of forests",
+    "Ocean Life": "Quality images of underwater photography",
+    "Garden Life": "Quality images of flowers",
+    "Countryside": "Featured pictures of landscapes",
+    "Mountain Wildlife": "Featured pictures of mountains",
+}
+GENERAL_CATEGORY = "Quality images of nature"
+IMAGE_PARAMS = {
+    "action": "query",
+    "prop": "imageinfo",
+    "iiprop": "url|extmetadata|mime|size",
+    "iiurlwidth": 1600,
+    "format": "json",
+    "formatversion": 2,
+    "origin": "*",
+}
+
+
 def get_json(url: str, **params):
     response = requests.get(url, params=params, timeout=35, headers={"User-Agent": "DailyPuzzler/1.0"})
     response.raise_for_status()
@@ -53,23 +74,24 @@ def download(url: str) -> Image.Image:
     return ImageOps.exif_transpose(image).convert("RGB")
 
 
-def candidates(query: str, seed: int):
-    data = get_json(
-        API,
-        action="query",
-        generator="search",
-        gsrsearch=f"{query} filetype:bitmap",
-        gsrnamespace=6,
-        gsrlimit=80,
-        prop="imageinfo",
-        iiprop="url|extmetadata|mime|size",
-        iiurlwidth=1600,
-        format="json",
-        formatversion=2,
-        origin="*",
-    )
+class CommonsError(RuntimeError):
+    pass
+
+
+def commons_pages(**params):
+    data = get_json(API, **IMAGE_PARAMS, **params)
+    if "error" in data:
+        error = data["error"]
+        raise CommonsError(f"{error.get('code', 'unknown')}: {error.get('info', '')}")
+    pages = data.get("query", {}).get("pages", [])
+    if not isinstance(pages, list):
+        raise CommonsError("Unexpected Commons pages format")
+    return pages, data.get("continue", {})
+
+
+def licensed_images(pages):
     results = []
-    for page in data.get("query", {}).get("pages", []):
+    for page in pages:
         info = (page.get("imageinfo") or [{}])[0]
         metadata = info.get("extmetadata") or {}
         license_name = (metadata.get("LicenseShortName") or {}).get("value", "")
@@ -82,7 +104,12 @@ def candidates(query: str, seed: int):
         ):
             continue
         image_url = info.get("thumburl") or info.get("url")
-        if not image_url or not str(info.get("mime", "")).startswith("image/"):
+        if (
+            page.get("pageid") is None
+            or not image_url
+            or not str(info.get("mime", "")).startswith("image/")
+            or min(info.get("width") or 0, info.get("height") or 0) < 450
+        ):
             continue
 
         def clean(field: str, fallback: str = "") -> str:
@@ -100,8 +127,58 @@ def candidates(query: str, seed: int):
             "foreign_landing_url": f"https://commons.wikimedia.org/?curid={page.get('pageid')}",
             "provider": "Wikimedia Commons",
         })
-    random.Random(seed).shuffle(results)
     return results
+
+
+def candidates(category, query, seed, category_cache, diagnostics):
+    def pool(name, params, limit):
+        results = []
+        continuation = {}
+        for _ in range(limit):
+            try:
+                pages, continuation = commons_pages(**params, **continuation)
+            except (requests.RequestException, CommonsError, ValueError) as exc:
+                diagnostics.append(f"{name}: {exc}")
+                print(diagnostics[-1], flush=True)
+                break
+            batch = licensed_images(pages)
+            diagnostics.append(f"{name}: {len(pages)} returned, {len(batch)} eligible")
+            print(diagnostics[-1], flush=True)
+            results.extend(batch)
+            if not continuation:
+                break
+        return results
+
+    seen = set()
+    rng = random.Random(seed)
+    search = pool(f"Search {query!r}", {
+        "generator": "search",
+        "gsrsearch": f"{query} filetype:bitmap",
+        "gsrnamespace": 6,
+        "gsrlimit": 35,
+    }, 1)
+    rng.shuffle(search)
+    for source in search:
+        if source["id"] not in seen:
+            seen.add(source["id"])
+            yield source, category
+
+    preferred = FALLBACK_CATEGORIES.get(category)
+    for name in dict.fromkeys((preferred, GENERAL_CATEGORY)):
+        if not name:
+            continue
+        if name not in category_cache:
+            category_cache[name] = pool(f"Category {name!r}", {
+                "generator": "categorymembers", "gcmtitle": f"Category:{name}",
+                "gcmtype": "file", "gcmlimit": 30,
+            }, 2)
+        sources = list(category_cache[name])
+        rng.shuffle(sources)
+        for source in sources:
+            if source["id"] not in seen:
+                seen.add(source["id"])
+                yield source, category if name == preferred else "Nature"
+
 
 
 def prepare(image: Image.Image) -> np.ndarray:
@@ -194,34 +271,57 @@ def main():
     seed = int(today.replace("-", ""))
     rng = random.Random(seed)
     topics = rng.sample(TOPICS, 5)
-    day_dir = OUT / today
-    if day_dir.exists():
-        shutil.rmtree(day_dir)
-    entries = []
-    used = set()
-    for slot, (category, query) in enumerate(topics, 1):
-        errors = []
-        for source in candidates(query, seed + slot):
-            source_id = source.get("id") or source.get("url")
-            if source_id in used:
-                continue
-            try:
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".puzzler-", dir=OUT.parent) as temp:
+        staging = Path(temp)
+        day_dir = staging / today
+        entries = []
+        used = set()
+        category_cache = {}
+        for slot, (category, query) in enumerate(topics, 1):
+            errors, diagnostics = [], []
+            for source, label in candidates(category, query, seed + slot, category_cache, diagnostics):
+                source_id = source["id"]
+                if source_id in used:
+                    continue
                 item_dir = day_dir / f"picture-{slot}"
-                entry = convert(source, item_dir, seed, slot, category)
+                try:
+                    entry = convert(source, item_dir, seed, slot, label)
+                except Exception as exc:
+                    errors.append(f"{source_id}: {exc}")
+                    shutil.rmtree(item_dir, ignore_errors=True)
+                    continue
                 entry["baseUrl"] = f"{RAW_ROOT}/{today}/{item_dir.name}"
                 entries.append(entry)
                 used.add(source_id)
                 break
-            except Exception as exc:
-                errors.append(str(exc))
-        else:
-            raise RuntimeError(f"Could not build slot {slot}: {errors[-5:]}")
+            else:
+                raise RuntimeError(
+                    f"Could not build slot {slot} ({category}); "
+                    f"selection: {diagnostics}; conversion: {errors[-5:]}"
+                )
 
-    manifest = {"schema": 1, "date": today, "generatedAt": f"{today}T00:05:00Z", "pictures": entries}
-    OUT.mkdir(exist_ok=True)
-    (OUT / "current.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    (day_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-
+        manifest = {"schema": 1, "date": today, "generatedAt": f"{today}T00:05:00Z", "pictures": entries}
+        payload = json.dumps(manifest, indent=2)
+        (day_dir / "manifest.json").write_text(payload, encoding="utf-8")
+        staged_current = staging / "current.json"
+        staged_current.write_text(payload, encoding="utf-8")
+        OUT.mkdir(exist_ok=True)
+        published_day = OUT / today
+        previous_day = staging / "previous"
+        if published_day.exists():
+            published_day.rename(previous_day)
+        try:
+            day_dir.rename(published_day)
+            try:
+                staged_current.replace(OUT / "current.json")
+            except OSError:
+                shutil.rmtree(published_day)
+                raise
+        except OSError:
+            if previous_day.exists():
+                previous_day.rename(published_day)
+            raise
     dated = sorted(p for p in OUT.iterdir() if p.is_dir())
     for old in dated[:-14]:
         shutil.rmtree(old)
