@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T00:05:00Z",
+  "pictures": [
+    {
+      "id": "6ad3527c1b4c56f9",
+      "title": "View from the nature reserve S\u00fcdliche Fr\u00f6ttmaninger Heide to the landf",
+      "subtitle": "Nature \u2022 763 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "View from the nature reserve S\u00fcdliche Fr\u00f6ttmaninger Heide to the landfill Nord-West with thw wind powerstation Freimann.",
+        "creator": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=104915199",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-15/picture-1"
+    },
+    {
+      "id": "c6825660f38365c1",
+      "title": "Botanical garden . Sukhumi , Abkhazia .",
+      "subtitle": "Nature \u2022 701 shaped regions \u2022 118 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Botanical garden . Sukhumi , Abkhazia .",
+        "creator": "Hons084",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=37843654",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-15/picture-2"
+    },
+    {
+      "id": "ac27207584bc3b87",
+      "title": "Picture of a Columbine en ( Aquilegia en 'Blue Butterflies') flower. P",
+      "subtitle": "Garden Life \u2022 708 shaped regions \u2022 117 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Picture of a Columbine en ( Aquilegia en 'Blue Butterflies') flower. Photo taken in the Tennis Court garden at the Chanticleer Garden where it was species identified. Camera and Exposure Details: Camera: Nikon D50 Lens: Sigma 70mm f/2.8 EX DG Macro Exposure: 70mm (105mm in 35mm equivalent ) f/9 @ 1/80 s. (200 ISO)",
+        "creator": "Photo by and (c)2007 Derek Ramsey ( Ram-Man ). Co-attribution must be given to the Chanticleer Garden.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/?curid=2255792",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-15/picture-3"
+    },
+    {
+      "id": "ef4cf376cdc3add6",
+      "title": "Komodo National Park sea squirt ( Polycarpa aurata )",
+      "subtitle": "Ocean Life \u2022 707 shaped regions \u2022 118 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Komodo National Park sea squirt ( Polycarpa aurata )",
+        "creator": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=5633976",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-15/picture-4"
+    },
+    {
+      "id": "c36ccb6816c4b7a6",
+      "title": "to Hittisau Lecknertal also belongs to the Lake Leckner , which is use",
+      "subtitle": "Countryside \u2022 690 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "to Hittisau Lecknertal also belongs to the Lake Leckner , which is used agriculturally to mid-September from end of May. The Lecknerroad is a toll road above the plot Hoefle to insubric lake park (15 minutes walk). In the picture you Hoefle plot featuring a chapel, the guest house and nestling in the back Schneidenbach Alpe. Those snowy peaks on the left show the Falken and 1564m above the rear Schneidenbachalpe the Rohneh\u00f6he (Einguntkopf) 1639m. Both peaks lie on the border with Germany.",
+        "creator": "Feel free to use my photos, but please mention me as the author and if you want send me a message . or ( rufre@lenz-nenning.at )",
+        "license": "CC BY-SA 3.0 AT",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/?curid=28990864",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-15/picture-5"
+    }
+  ]
+}
