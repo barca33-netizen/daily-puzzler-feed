@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T00:05:00Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T00:05:00Z",
   "pictures": [
     {
-      "id": "0920a2ec7b0ae608",
-      "title": "Bilberry bush ( Vaccinium myrtillus ) and mixed mosses the ravine in G",
-      "subtitle": "Woodland Scene \u2022 680 shaped regions \u2022 118 colours",
+      "id": "c991b7faa6099a07",
+      "title": "Tarvasj\u00f5gi at K\u00f5rvemaa Nature Park in Estonia.",
+      "subtitle": "Woodland Scene \u2022 730 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "Bilberry bush ( Vaccinium myrtillus ) and mixed mosses the ravine in Gullmarsskogen Nature Reserve, Lysekil Municipality , Sweden. The image is focus stacked from six photos.",
-        "creator": "W.carter",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "pageUrl": "https://commons.wikimedia.org/?curid=69136212",
+        "title": "Tarvasj\u00f5gi at K\u00f5rvemaa Nature Park in Estonia.",
+        "creator": "Ireen Trummer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=18000554",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-16/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-17/picture-1"
     },
     {
-      "id": "91fb38cb8bb041d3",
-      "title": "Picture of a Columbine en ( Aquilegia en 'Blue Butterflies') flower. P",
-      "subtitle": "Garden Life \u2022 708 shaped regions \u2022 117 colours",
+      "id": "1f2b84be65989ab1",
+      "title": "Countryside near Burrenbridge, Lacken Road, Castlewellan, County Down,",
+      "subtitle": "Countryside \u2022 754 shaped regions \u2022 119 colours",
       "path": "picture-2",
       "source": {
-        "title": "Picture of a Columbine en ( Aquilegia en 'Blue Butterflies') flower. Photo taken in the Tennis Court garden at the Chanticleer Garden where it was species identified. Camera and Exposure Details: Camera: Nikon D50 Lens: Sigma 70mm f/2.8 EX DG Macro Exposure: 70mm (105mm in 35mm equivalent ) f/9 @ 1/80 s. (200 ISO)",
-        "creator": "Photo by and (c)2007 Derek Ramsey ( Ram-Man ). Co-attribution must be given to the Chanticleer Garden.",
+        "title": "Countryside near Burrenbridge, Lacken Road, Castlewellan, County Down, Northern Ireland, May 2010",
+        "creator": "Ardfern",
         "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "pageUrl": "https://commons.wikimedia.org/?curid=2255792",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=10769898",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-16/picture-2"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-17/picture-2"
     },
     {
-      "id": "c17843bf3b2f5e87",
-      "title": "View from a height close to the mouth of the Notauslasskanal into the ",
-      "subtitle": "Nature \u2022 736 shaped regions \u2022 119 colours",
+      "id": "a87add28bb78dd7f",
+      "title": "Notodoris gardineri (Eliot, 1906), a species of nudibranch : a shell-l",
+      "subtitle": "Ocean Life \u2022 711 shaped regions \u2022 120 colours",
       "path": "picture-3",
       "source": {
-        "title": "View from a height close to the mouth of the Notauslasskanal into the Isar on the Isarsteg Unterf\u00f6hring.",
-        "creator": "Flocci Nivis",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=104936399",
+        "title": "Notodoris gardineri (Eliot, 1906), a species of nudibranch : a shell-less marine gastropod mollusk in the family Aegiridae . This individual was taken in the wild on a reef to the east of Loloata island, in Kairuku-Hiri District , Papua New Guinea .",
+        "creator": "Nhobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=27291770",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-16/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-17/picture-3"
     },
     {
-      "id": "e08b15e284029330",
-      "title": "Sunset over Tossa de Mar , Mass\u00eds de l'Ardenya, also known as Mass\u00eds d",
-      "subtitle": "Nature \u2022 769 shaped regions \u2022 115 colours",
+      "id": "5593b299345e0abb",
+      "title": "Lepidoptera",
+      "subtitle": "Garden Life \u2022 685 shaped regions \u2022 119 colours",
       "path": "picture-4",
       "source": {
-        "title": "Sunset over Tossa de Mar , Mass\u00eds de l'Ardenya, also known as Mass\u00eds de Cadiretes , Catalonia , Spain .",
-        "creator": "Moahim",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=92533678",
+        "title": "Lepidoptera",
+        "creator": "lwolfartist",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=134035218",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-16/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-17/picture-4"
     },
     {
-      "id": "95a20e0e66400592",
-      "title": "View from the Isarsteg Unterf\u00f6hring to the North on the Isar Bridge Un",
-      "subtitle": "Nature \u2022 773 shaped regions \u2022 119 colours",
+      "id": "c9ad82f2b1923a13",
+      "title": "Wildlife photographers wearing a ghillie suit looking for red deers in",
+      "subtitle": "Wildlife Portrait \u2022 708 shaped regions \u2022 120 colours",
       "path": "picture-5",
       "source": {
-        "title": "View from the Isarsteg Unterf\u00f6hring to the North on the Isar Bridge Unterf\u00f6hring.",
-        "creator": "Flocci Nivis",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=104936393",
+        "title": "Wildlife photographers wearing a ghillie suit looking for red deers in the Aletsch Forest Nature Reserve. Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence. Image set number 1 out of 6.",
+        "creator": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=142044530",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-16/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-17/picture-5"
     }
   ]
 }
