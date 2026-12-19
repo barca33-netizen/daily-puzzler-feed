@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T00:05:00Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:05:00Z",
   "pictures": [
     {
-      "id": "a31a0881dcaa8b04",
-      "title": "Mountain Gorilla female eating the root, Mubare Group, Buhoma sector, ",
-      "subtitle": "Mountain Wildlife \u2022 766 shaped regions \u2022 118 colours",
+      "id": "79d62e181667acfe",
+      "title": "Panthers, after Stubbs, engraved by Thomas Landseer Engravings of lion",
+      "subtitle": "Big Cats \u2022 744 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "Mountain Gorilla female eating the root, Mubare Group, Buhoma sector, Bwindi Impenetrable Forest, Uganda.",
-        "creator": "Charles J. Sharp",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=87883323",
+        "title": "Panthers, after Stubbs, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
+        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=44556489",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-18/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-1"
     },
     {
-      "id": "3a2ed6e794de1be4",
-      "title": "Sunset over Tossa de Mar , Mass\u00eds de l'Ardenya, also known as Mass\u00eds d",
-      "subtitle": "Nature \u2022 769 shaped regions \u2022 115 colours",
+      "id": "f429ed7a97cb7193",
+      "title": "Andean flamingos ( Phoenicoparrus andinus ) in the Ca\u00f1apa lake , Boliv",
+      "subtitle": "Mountain Wildlife \u2022 761 shaped regions \u2022 118 colours",
       "path": "picture-2",
       "source": {
-        "title": "Sunset over Tossa de Mar , Mass\u00eds de l'Ardenya, also known as Mass\u00eds de Cadiretes , Catalonia , Spain .",
-        "creator": "Moahim",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=92533678",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-18/picture-2"
-    },
-    {
-      "id": "03612af330adf4df",
-      "title": "Two puppies playing together, one dominating, standing over the other ",
-      "subtitle": "Countryside \u2022 713 shaped regions \u2022 120 colours",
-      "path": "picture-3",
-      "source": {
-        "title": "Two puppies playing together, one dominating, standing over the other lying in supine position, at golden hour in the countryside of Don Det , Si Phan Don , Laos .",
-        "creator": "Basile Morin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=143038327",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-18/picture-3"
-    },
-    {
-      "id": "b492d5094085ef83",
-      "title": "Royal angelfish ( Pygoplites diacanthus ), Ras Muhammad National Park,",
-      "subtitle": "Ocean Life \u2022 660 shaped regions \u2022 118 colours",
-      "path": "picture-4",
-      "source": {
-        "title": "Royal angelfish ( Pygoplites diacanthus ), Ras Muhammad National Park, Red Sea, Egypt. The body of the royal angelfish is moderately elongate, is very compressed and can reach a length of up to 25 centimetres (9.8 in) It's widely distributed throughout the Indo-Pacific and can be found in the Red Sea and Indian Ocean around East Africa and the Maldives, stretching to the Tuamoto Islands, New Caledonia, and Great Barrier Reef. The royal angelfish occurs at depths ranging from 0 to 80m (0 to 262 ft), in coral rich areas of lagoons, reefs, and are also often found in the vicinity of caves. It is a carnivorous species that feeds on sponges and tunicates located throughout reefs and underwater caves. They are a non-migratory species that can be found solitary, in pairs, or groups. Probably the most spectacular fish I've ever seen underwater in terms of colors. we have no FPs of the whole family Pomacanthidae (marine angelfishes).",
+        "title": "Andean flamingos ( Phoenicoparrus andinus ) in the Ca\u00f1apa lake , Bolivia. The Ca\u00f1apa Lake is an endorheic salt lake of a surface of 1.42 square kilometres (0.55 sq mi) located in the Potos\u00ed Department , southwestern Bolivia .",
         "creator": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=118991239",
+        "pageUrl": "https://commons.wikimedia.org/?curid=47619294",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-18/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-2"
     },
     {
-      "id": "12d69ae18e6464c7",
-      "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6st",
-      "subtitle": "Nature \u2022 684 shaped regions \u2022 120 colours",
-      "path": "picture-5",
+      "id": "e2de55200401b869",
+      "title": "Brown calf lying in the countryside of Don Det , Si Phan Don , Laos , ",
+      "subtitle": "Countryside \u2022 747 shaped regions \u2022 120 colours",
+      "path": "picture-3",
       "source": {
-        "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6sterreich",
-        "creator": "TheRunnerUp",
+        "title": "Brown calf lying in the countryside of Don Det , Si Phan Don , Laos , at golden hour .",
+        "creator": "Basile Morin",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=107821948",
+        "pageUrl": "https://commons.wikimedia.org/?curid=113132943",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-18/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-3"
+    },
+    {
+      "id": "85ba10b81cb70074",
+      "title": "White Ibis - Eudocimus albus, Fairchild Tropical Gardens, Coral Gables",
+      "subtitle": "Tropical Nature \u2022 697 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "White Ibis - Eudocimus albus, Fairchild Tropical Gardens, Coral Gables, Florida. With its bright blue eyes, red-orange bill, and pink legs, this is a stunning bird.",
+        "creator": "Judy Gallagher",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=55259211",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-4"
+    },
+    {
+      "id": "53f998c45e966edf",
+      "title": "Pic. 1. Baron M\u00fcnchhausen underwater.",
+      "subtitle": "Ocean Life \u2022 701 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Pic. 1. Baron M\u00fcnchhausen underwater.",
+        "creator": "Gottfried Franz (1846-1905)",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=7686240",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-5"
     }
   ]
 }
