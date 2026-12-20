@@ -1,82 +1,82 @@
 {
   "schema": 1,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:05:00Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T00:05:00Z",
   "pictures": [
     {
-      "id": "79d62e181667acfe",
-      "title": "Panthers, after Stubbs, engraved by Thomas Landseer Engravings of lion",
-      "subtitle": "Big Cats \u2022 744 shaped regions \u2022 120 colours",
+      "id": "b90b6bf2b8ce9e1a",
+      "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u30af\u30e2\u30b6\u30eb\u5cf6",
+      "subtitle": "Woodland Scene \u2022 718 shaped regions \u2022 118 colours",
       "path": "picture-1",
       "source": {
-        "title": "Panthers, after Stubbs, engraved by Thomas Landseer Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer, by his brother, Thomas Landseer. Printed from the original plates, pub. between 1823 and 1828.",
-        "creator": "Landseer, Edwin Henry; Landseer, Edwin Henry; Landseer, Thomas",
-        "license": "PUBLIC DOMAIN",
-        "licenseUrl": "",
-        "pageUrl": "https://commons.wikimedia.org/?curid=44556489",
+        "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u30af\u30e2\u30b6\u30eb\u5cf6",
+        "creator": "\u305d\u3089\u307f\u307f (Soramimi)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=40018353",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-1"
     },
     {
-      "id": "f429ed7a97cb7193",
-      "title": "Andean flamingos ( Phoenicoparrus andinus ) in the Ca\u00f1apa lake , Boliv",
-      "subtitle": "Mountain Wildlife \u2022 761 shaped regions \u2022 118 colours",
+      "id": "7655cfa93c813414",
+      "title": "This is a photo of a monument in Thailand identified by the ID",
+      "subtitle": "Countryside \u2022 728 shaped regions \u2022 116 colours",
       "path": "picture-2",
       "source": {
-        "title": "Andean flamingos ( Phoenicoparrus andinus ) in the Ca\u00f1apa lake , Bolivia. The Ca\u00f1apa Lake is an endorheic salt lake of a surface of 1.42 square kilometres (0.55 sq mi) located in the Potos\u00ed Department , southwestern Bolivia .",
-        "creator": "Diego Delso",
+        "title": "This is a photo of a monument in Thailand identified by the ID",
+        "creator": "BerryJ",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=47619294",
+        "pageUrl": "https://commons.wikimedia.org/?curid=62891762",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-2"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-2"
     },
     {
-      "id": "e2de55200401b869",
-      "title": "Brown calf lying in the countryside of Don Det , Si Phan Don , Laos , ",
-      "subtitle": "Countryside \u2022 747 shaped regions \u2022 120 colours",
+      "id": "9a754b7acabfd4b4",
+      "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6st",
+      "subtitle": "Nature \u2022 684 shaped regions \u2022 120 colours",
       "path": "picture-3",
       "source": {
-        "title": "Brown calf lying in the countryside of Don Det , Si Phan Don , Laos , at golden hour .",
-        "creator": "Basile Morin",
+        "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6sterreich",
+        "creator": "TheRunnerUp",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=113132943",
+        "pageUrl": "https://commons.wikimedia.org/?curid=107821948",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-3"
     },
     {
-      "id": "85ba10b81cb70074",
-      "title": "White Ibis - Eudocimus albus, Fairchild Tropical Gardens, Coral Gables",
-      "subtitle": "Tropical Nature \u2022 697 shaped regions \u2022 119 colours",
+      "id": "eaebfe47822583ca",
+      "title": "View from the Isarsteg Unterf\u00f6hring to the North on the Isar Bridge Un",
+      "subtitle": "Nature \u2022 773 shaped regions \u2022 119 colours",
       "path": "picture-4",
       "source": {
-        "title": "White Ibis - Eudocimus albus, Fairchild Tropical Gardens, Coral Gables, Florida. With its bright blue eyes, red-orange bill, and pink legs, this is a stunning bird.",
-        "creator": "Judy Gallagher",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=55259211",
+        "title": "View from the Isarsteg Unterf\u00f6hring to the North on the Isar Bridge Unterf\u00f6hring.",
+        "creator": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=104936393",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-4"
     },
     {
-      "id": "53f998c45e966edf",
-      "title": "Pic. 1. Baron M\u00fcnchhausen underwater.",
-      "subtitle": "Ocean Life \u2022 701 shaped regions \u2022 120 colours",
+      "id": "2118c3afe8642388",
+      "title": "Botanic Gardens . Central Region , Singapore .",
+      "subtitle": "Nature \u2022 654 shaped regions \u2022 120 colours",
       "path": "picture-5",
       "source": {
-        "title": "Pic. 1. Baron M\u00fcnchhausen underwater.",
-        "creator": "Gottfried Franz (1846-1905)",
-        "license": "PUBLIC DOMAIN",
-        "licenseUrl": "",
-        "pageUrl": "https://commons.wikimedia.org/?curid=7686240",
+        "title": "Botanic Gardens . Central Region , Singapore .",
+        "creator": "Marcin Konsek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=55648017",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-19/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-5"
     }
   ]
 }
