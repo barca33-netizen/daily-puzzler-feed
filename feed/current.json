@@ -1,43 +1,28 @@
 {
   "schema": 1,
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T00:05:00Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T00:05:00Z",
   "pictures": [
     {
-      "id": "b90b6bf2b8ce9e1a",
-      "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u30af\u30e2\u30b6\u30eb\u5cf6",
-      "subtitle": "Woodland Scene \u2022 718 shaped regions \u2022 118 colours",
+      "id": "9fc8394f65139dff",
+      "title": "Wildlife photographers wearing a ghillie suit looking for red deers in",
+      "subtitle": "Wildlife Portrait \u2022 708 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u30af\u30e2\u30b6\u30eb\u5cf6",
-        "creator": "\u305d\u3089\u307f\u307f (Soramimi)",
+        "title": "Wildlife photographers wearing a ghillie suit looking for red deers in the Aletsch Forest Nature Reserve. Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence. Image set number 1 out of 6.",
+        "creator": "Giles Laurent",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=40018353",
+        "pageUrl": "https://commons.wikimedia.org/?curid=142044530",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-21/picture-1"
     },
     {
-      "id": "7655cfa93c813414",
-      "title": "This is a photo of a monument in Thailand identified by the ID",
-      "subtitle": "Countryside \u2022 728 shaped regions \u2022 116 colours",
-      "path": "picture-2",
-      "source": {
-        "title": "This is a photo of a monument in Thailand identified by the ID",
-        "creator": "BerryJ",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=62891762",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-2"
-    },
-    {
-      "id": "9a754b7acabfd4b4",
+      "id": "98ade82bce1b51c5",
       "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6st",
       "subtitle": "Nature \u2022 684 shaped regions \u2022 120 colours",
-      "path": "picture-3",
+      "path": "picture-2",
       "source": {
         "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6sterreich",
         "creator": "TheRunnerUp",
@@ -46,13 +31,13 @@
         "pageUrl": "https://commons.wikimedia.org/?curid=107821948",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-21/picture-2"
     },
     {
-      "id": "eaebfe47822583ca",
+      "id": "2f3e1a1929010ecc",
       "title": "View from the Isarsteg Unterf\u00f6hring to the North on the Isar Bridge Un",
       "subtitle": "Nature \u2022 773 shaped regions \u2022 119 colours",
-      "path": "picture-4",
+      "path": "picture-3",
       "source": {
         "title": "View from the Isarsteg Unterf\u00f6hring to the North on the Isar Bridge Unterf\u00f6hring.",
         "creator": "Flocci Nivis",
@@ -61,22 +46,37 @@
         "pageUrl": "https://commons.wikimedia.org/?curid=104936393",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-21/picture-3"
     },
     {
-      "id": "2118c3afe8642388",
-      "title": "Botanic Gardens . Central Region , Singapore .",
-      "subtitle": "Nature \u2022 654 shaped regions \u2022 120 colours",
-      "path": "picture-5",
+      "id": "f4120c0e96c1cfde",
+      "title": "Common tiger ( Danaus genutia genutia ) male, Kumarakom, Kerala, India",
+      "subtitle": "Garden Life \u2022 712 shaped regions \u2022 119 colours",
+      "path": "picture-4",
       "source": {
-        "title": "Botanic Gardens . Central Region , Singapore .",
-        "creator": "Marcin Konsek",
+        "title": "Common tiger ( Danaus genutia genutia ) male, Kumarakom, Kerala, India",
+        "creator": "Charles J. Sharp",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=55648017",
+        "pageUrl": "https://commons.wikimedia.org/?curid=65427897",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-20/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-21/picture-4"
+    },
+    {
+      "id": "7698261af0956923",
+      "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, ",
+      "subtitle": "Mountain Wildlife \u2022 754 shaped regions \u2022 119 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "A morning at Rocky Mountain Arsenal National Wildlife Refuge. Denver, Colorado. Deer. Buffalo. Bison.",
+        "creator": "mark byzewski",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=159656144",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-21/picture-5"
     }
   ]
 }
