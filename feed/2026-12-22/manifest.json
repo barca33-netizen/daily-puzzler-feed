@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T00:05:00Z",
+  "pictures": [
+    {
+      "id": "21a5dd4d3211b160",
+      "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6st",
+      "subtitle": "Nature \u2022 684 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Am Pleschnitzzinken, Eisenhut. Michaelerberg-Pruggern, Steiermark, \u00d6sterreich",
+        "creator": "TheRunnerUp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=107821948",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-22/picture-1"
+    },
+    {
+      "id": "45557ac579e2dc80",
+      "title": "Leaves of grass at Sunrise in the B\u00f6rnste hamlet, Kirchspiel, D\u00fclmen ,",
+      "subtitle": "Woodland Scene \u2022 726 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Leaves of grass at Sunrise in the B\u00f6rnste hamlet, Kirchspiel, D\u00fclmen , North Rhine-Westphalia , Germany",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=63419243",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-22/picture-2"
+    },
+    {
+      "id": "f684c570fe23c967",
+      "title": "Botanic Gardens . Central Region , Singapore .",
+      "subtitle": "Nature \u2022 654 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Botanic Gardens . Central Region , Singapore .",
+        "creator": "Marcin Konsek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=55648017",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-22/picture-3"
+    },
+    {
+      "id": "02bc4cd16cb48ae0",
+      "title": "Winter am Achensee in Tirol .",
+      "subtitle": "Countryside \u2022 780 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Winter am Achensee in Tirol .",
+        "creator": "friedrich",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "pageUrl": "https://commons.wikimedia.org/?curid=2987308",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-22/picture-4"
+    },
+    {
+      "id": "467a4805a82569b9",
+      "title": "Beskid S\u0105decki mountains (Poland) in winter 2016/2017",
+      "subtitle": "Mountain Wildlife \u2022 730 shaped regions \u2022 118 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Beskid S\u0105decki mountains (Poland) in winter 2016/2017",
+        "creator": "Pudelek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=58958923",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-22/picture-5"
+    }
+  ]
+}
