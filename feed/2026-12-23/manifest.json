@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T00:05:00Z",
+  "pictures": [
+    {
+      "id": "c26aadc19a19af51",
+      "title": "Leaves of grass at Sunrise in the B\u00f6rnste hamlet, Kirchspiel, D\u00fclmen ,",
+      "subtitle": "Woodland Scene \u2022 726 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Leaves of grass at Sunrise in the B\u00f6rnste hamlet, Kirchspiel, D\u00fclmen , North Rhine-Westphalia , Germany",
+        "creator": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=63419243",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-23/picture-1"
+    },
+    {
+      "id": "c2702fac3ece1216",
+      "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down,",
+      "subtitle": "Countryside \u2022 711 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Countryside near Burrenbridge, Dublin Road, Castlewellan, County Down, Northern Ireland, May 2010",
+        "creator": "Ardfern",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=10719874",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-23/picture-2"
+    },
+    {
+      "id": "466d1d73bd6df02a",
+      "title": "View to the northwest from the 1000 Islands Tower , Hill Island , Onta",
+      "subtitle": "Nature \u2022 743 shaped regions \u2022 119 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "View to the northwest from the 1000 Islands Tower , Hill Island , Ontario .",
+        "creator": "King of Hearts",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=92318545",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-23/picture-3"
+    },
+    {
+      "id": "f5b845ea5a32af6b",
+      "title": "Botanic Gardens . Central Region , Singapore .",
+      "subtitle": "Nature \u2022 654 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Botanic Gardens . Central Region , Singapore .",
+        "creator": "Marcin Konsek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=55648017",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-23/picture-4"
+    },
+    {
+      "id": "86a90220fa42eaa4",
+      "title": "Green karst peaks seen from the top of Mount Nam Xay (Northern view), ",
+      "subtitle": "Mountain Wildlife \u2022 757 shaped regions \u2022 115 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Green karst peaks seen from the top of Mount Nam Xay (Northern view), a sunny morning at 6:19 am during the monsoon , in Vang Vieng , Vientiane Province , Laos .",
+        "creator": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=95302275",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-23/picture-5"
+    }
+  ]
+}
