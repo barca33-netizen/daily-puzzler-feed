@@ -11,7 +11,9 @@ import random
 import re
 import shutil
 import tempfile
-from datetime import date
+import time
+from datetime import date, datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import numpy as np
@@ -54,28 +56,97 @@ IMAGE_PARAMS = {
     "format": "json",
     "formatversion": 2,
     "origin": "*",
+    "maxlag": 5,
 }
 
 
+USER_AGENT = "DailyPuzzler/1.1 (https://github.com/barca33-netizen/daily-puzzler-feed)"
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": USER_AGENT})
+RETRY_DELAYS = (15, 30, 60)
+MAX_RETRY_WAIT = 180
+REQUEST_INTERVAL = 6
+_last_request = None
+
+
+class CommonsError(RuntimeError):
+    pass
+
+
+class CommonsThrottled(RuntimeError):
+    """Stop the build without further requests when Commons remains overloaded."""
+
+
+def pace():
+    global _last_request
+    now = time.monotonic()
+    if _last_request is not None:
+        time.sleep(max(0, REQUEST_INTERVAL - (now - _last_request)))
+    _last_request = time.monotonic()
+
+
+def retry_delay(response, attempt):
+    delay = RETRY_DELAYS[attempt]
+    header = response.headers.get("Retry-After")
+    if header:
+        try:
+            seconds = int(header)
+        except ValueError:
+            try:
+                until = parsedate_to_datetime(header)
+                if until.tzinfo is None:
+                    until = until.replace(tzinfo=timezone.utc)
+                seconds = (until - datetime.now(timezone.utc)).total_seconds()
+            except (TypeError, ValueError, OverflowError):
+                seconds = 0
+        delay = max(delay, seconds)
+    return delay
+
+
+def commons_request(url, *, json_response=False, **kwargs):
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        pace()
+        response = SESSION.get(url, **kwargs)
+        retryable = response.status_code in (429, 502, 503, 504)
+        data = None
+        if not retryable:
+            try:
+                response.raise_for_status()
+                if not json_response:
+                    return response
+                data = response.json()
+                retryable = data.get("error", {}).get("code") in ("maxlag", "ratelimited")
+                if not retryable:
+                    return data
+            finally:
+                # For image downloads, keep only a successful response open.
+                if json_response or response.status_code >= 400:
+                    response.close()
+
+        reason = (data or {}).get("error", {}).get("code", response.status_code)
+        response.close()
+        if attempt == len(RETRY_DELAYS):
+            raise CommonsThrottled(f"Commons still overloaded ({reason}); keeping the previous feed")
+        delay = retry_delay(response, attempt)
+        if delay > MAX_RETRY_WAIT:
+            raise CommonsThrottled(f"Commons requested a {delay:.0f}s wait; keeping the previous feed")
+        print(f"Commons temporarily unavailable ({reason}); waiting {delay:.0f}s before retry", flush=True)
+        time.sleep(delay)
+    raise AssertionError("unreachable")
+
+
 def get_json(url: str, **params):
-    response = requests.get(url, params=params, timeout=35, headers={"User-Agent": "DailyPuzzler/1.0"})
-    response.raise_for_status()
-    return response.json()
+    return commons_request(url, json_response=True, params=params, timeout=35)
 
 
 def download(url: str) -> Image.Image:
-    response = requests.get(url, timeout=45, headers={"User-Agent": "DailyPuzzler/1.0"}, stream=True)
-    response.raise_for_status()
-    content = response.raw.read(14_000_001)
+    with commons_request(url, timeout=45, stream=True) as response:
+        content = response.raw.read(14_000_001)
     if len(content) > 14_000_000:
         raise ValueError("image too large")
     image = Image.open(io.BytesIO(content))
     image.load()
     return ImageOps.exif_transpose(image).convert("RGB")
-
-
-class CommonsError(RuntimeError):
-    pass
 
 
 def commons_pages(**params):
@@ -134,12 +205,14 @@ def candidates(category, query, seed, category_cache, diagnostics):
     def pool(name, params, limit):
         results = []
         continuation = {}
+        complete = True
         for _ in range(limit):
             try:
                 pages, continuation = commons_pages(**params, **continuation)
             except (requests.RequestException, CommonsError, ValueError) as exc:
                 diagnostics.append(f"{name}: {exc}")
                 print(diagnostics[-1], flush=True)
+                complete = False
                 break
             batch = licensed_images(pages)
             diagnostics.append(f"{name}: {len(pages)} returned, {len(batch)} eligible")
@@ -147,11 +220,11 @@ def candidates(category, query, seed, category_cache, diagnostics):
             results.extend(batch)
             if not continuation:
                 break
-        return results
+        return results, complete
 
     seen = set()
     rng = random.Random(seed)
-    search = pool(f"Search {query!r}", {
+    search, _ = pool(f"Search {query!r}", {
         "generator": "search",
         "gsrsearch": f"{query} filetype:bitmap",
         "gsrnamespace": 6,
@@ -168,11 +241,15 @@ def candidates(category, query, seed, category_cache, diagnostics):
         if not name:
             continue
         if name not in category_cache:
-            category_cache[name] = pool(f"Category {name!r}", {
+            sources, complete = pool(f"Category {name!r}", {
                 "generator": "categorymembers", "gcmtitle": f"Category:{name}",
                 "gcmtype": "file", "gcmlimit": 30,
             }, 2)
-        sources = list(category_cache[name])
+            if complete or sources:
+                category_cache[name] = sources
+        else:
+            sources = category_cache[name]
+        sources = list(sources)
         rng.shuffle(sources)
         for source in sources:
             if source["id"] not in seen:
@@ -287,6 +364,8 @@ def main():
                 item_dir = day_dir / f"picture-{slot}"
                 try:
                     entry = convert(source, item_dir, seed, slot, label)
+                except CommonsThrottled:
+                    raise
                 except Exception as exc:
                     errors.append(f"{source_id}: {exc}")
                     shutil.rmtree(item_dir, ignore_errors=True)
@@ -329,3 +408,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
