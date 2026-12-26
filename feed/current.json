@@ -1,43 +1,28 @@
 {
   "schema": 1,
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T00:05:00Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T00:05:00Z",
   "pictures": [
     {
-      "id": "60e524637eee1a47",
-      "title": "Beskid S\u0105decki mountains (Poland) in winter 2016/2017",
-      "subtitle": "Mountain Wildlife \u2022 730 shaped regions \u2022 118 colours",
+      "id": "37918f8b8bbac93f",
+      "title": "Botanic Gardens . Central Region , Singapore .",
+      "subtitle": "Nature \u2022 654 shaped regions \u2022 120 colours",
       "path": "picture-1",
       "source": {
-        "title": "Beskid S\u0105decki mountains (Poland) in winter 2016/2017",
-        "creator": "Pudelek",
+        "title": "Botanic Gardens . Central Region , Singapore .",
+        "creator": "Marcin Konsek",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=58958923",
+        "pageUrl": "https://commons.wikimedia.org/?curid=55648017",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-25/picture-1"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-26/picture-1"
     },
     {
-      "id": "fbc13d7324dfa972",
-      "title": "Handbill of Merchant's Hall, [1739], announcing A lion, lionesses, tig",
-      "subtitle": "Big Cats \u2022 600 shaped regions \u2022 120 colours",
-      "path": "picture-2",
-      "source": {
-        "title": "Handbill of Merchant's Hall, [1739], announcing A lion, lionesses, tigers, etc.; \"with several other rarities, too tedious to mention\"; 1739 (manuscript); Lion; Two large lionesses, or she-lions; Large he-tiger; One large she-tiger; Beautiful, noble panther; Large, wonderful, surprizing hyena; Large leopard; Large man tyger or Mounton Monster from Africa; [Handbill of Merchant's Hall, [1739], announcing A lion, lionesses, tigers, etc. ]",
-        "creator": "Charles Benjamin Incledon, 1763-1826 [performer]",
-        "license": "PUBLIC DOMAIN",
-        "licenseUrl": "",
-        "pageUrl": "https://commons.wikimedia.org/?curid=46747241",
-        "provider": "Wikimedia Commons"
-      },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-25/picture-2"
-    },
-    {
-      "id": "30810af31c55ca83",
+      "id": "3002b77d130372e6",
       "title": "View over fields in the protected landscape area Quellgebiet des K\u00f6lle",
       "subtitle": "Nature \u2022 753 shaped regions \u2022 119 colours",
-      "path": "picture-3",
+      "path": "picture-2",
       "source": {
         "title": "View over fields in the protected landscape area Quellgebiet des K\u00f6llerbaches zwischen Gro\u00dfwald und Kirschhofer Tal on Eiweiler.",
         "creator": "Flocci Nivis",
@@ -46,37 +31,52 @@
         "pageUrl": "https://commons.wikimedia.org/?curid=104992936",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-25/picture-3"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-26/picture-2"
     },
     {
-      "id": "d3fc4b57e1a74b74",
-      "title": "The Nahe in Idar-Oberstein. Ahead is a graffiti area located at the ri",
-      "subtitle": "Nature \u2022 716 shaped regions \u2022 118 colours",
+      "id": "ef56577c6ee18de4",
+      "title": "Lake Gentau reflecting the Pic du Midi d'Ossau (Pyr\u00e9n\u00e9es-Atlantiques, ",
+      "subtitle": "Mountain Wildlife \u2022 729 shaped regions \u2022 116 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Lake Gentau reflecting the Pic du Midi d'Ossau (Pyr\u00e9n\u00e9es-Atlantiques, France).",
+        "creator": "Myrabella",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11263585",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-26/picture-3"
+    },
+    {
+      "id": "083540f4e0c5fe7e",
+      "title": "Cyphoma signatum (Fingerprint Cowry \u2013 Haiti)",
+      "subtitle": "Wildlife Portrait \u2022 648 shaped regions \u2022 120 colours",
       "path": "picture-4",
       "source": {
-        "title": "The Nahe in Idar-Oberstein. Ahead is a graffiti area located at the river.",
-        "creator": "Flocci Nivis",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "pageUrl": "https://commons.wikimedia.org/?curid=117622595",
+        "title": "Cyphoma signatum (Fingerprint Cowry \u2013 Haiti)",
+        "creator": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11462822",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-25/picture-4"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-26/picture-4"
     },
     {
-      "id": "8188ef120cf31db7",
-      "title": "Clearing with a spruce ( Picea abies ) tree stump in the ravine in Gul",
-      "subtitle": "Woodland Scene \u2022 729 shaped regions \u2022 120 colours",
+      "id": "4a8163b7d775e44c",
+      "title": "on Bird's Foot Trefoil Lotus corniculatus",
+      "subtitle": "Garden Life \u2022 719 shaped regions \u2022 120 colours",
       "path": "picture-5",
       "source": {
-        "title": "Clearing with a spruce ( Picea abies ) tree stump in the ravine in Gullmarsskogen Nature Reserve, Lysekil Municipality , Sweden.",
-        "creator": "W.carter",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "pageUrl": "https://commons.wikimedia.org/?curid=69056120",
+        "title": "on Bird's Foot Trefoil Lotus corniculatus",
+        "creator": "Paul Harrison",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=109922695",
         "provider": "Wikimedia Commons"
       },
-      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-25/picture-5"
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-26/picture-5"
     }
   ]
 }
