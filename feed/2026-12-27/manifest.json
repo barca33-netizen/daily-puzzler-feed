@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:05:00Z",
+  "pictures": [
+    {
+      "id": "a874b056df048d13",
+      "title": "Mountain stream Aval S-charl, tributary of the Clemgia.",
+      "subtitle": "Woodland Scene \u2022 695 shaped regions \u2022 115 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Mountain stream Aval S-charl, tributary of the Clemgia.",
+        "creator": "Dominicus Johannes Bergsma",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=154193672",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-27/picture-1"
+    },
+    {
+      "id": "ac7d69b316b26923",
+      "title": "The Nahe in Idar-Oberstein. Ahead is a graffiti area located at the ri",
+      "subtitle": "Nature \u2022 716 shaped regions \u2022 118 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "The Nahe in Idar-Oberstein. Ahead is a graffiti area located at the river.",
+        "creator": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=117622595",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-27/picture-2"
+    },
+    {
+      "id": "79c4c8c8fecb4ac1",
+      "title": "Chapel Holy Leonard from 1528 in Benesirnitz, municipality Albeck , di",
+      "subtitle": "Countryside \u2022 722 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Chapel Holy Leonard from 1528 in Benesirnitz, municipality Albeck , district Feldkirchen, Carinthia , Austria , EU",
+        "creator": "Johann Jaritz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=40489839",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-27/picture-3"
+    },
+    {
+      "id": "5d0f6fc6f8bc306d",
+      "title": "Forcipiger flavissimus Yellow Longnose Butterflyfish",
+      "subtitle": "Ocean Life \u2022 744 shaped regions \u2022 117 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Forcipiger flavissimus Yellow Longnose Butterflyfish",
+        "creator": "Nhobgood",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=27300158",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-27/picture-4"
+    },
+    {
+      "id": "9390fc486f2353e9",
+      "title": "A JR East 205-600 series 4-car EMU on the Nikko Line",
+      "subtitle": "Mountain Wildlife \u2022 769 shaped regions \u2022 116 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "A JR East 205-600 series 4-car EMU on the Nikko Line",
+        "creator": "Fortew F",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=28889862",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-27/picture-5"
+    }
+  ]
+}
