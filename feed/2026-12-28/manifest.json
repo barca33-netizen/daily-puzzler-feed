@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:05:00Z",
+  "pictures": [
+    {
+      "id": "133b22af0c9d7932",
+      "title": "Lake Gentau reflecting the Pic du Midi d'Ossau (Pyr\u00e9n\u00e9es-Atlantiques, ",
+      "subtitle": "Mountain Wildlife \u2022 729 shaped regions \u2022 116 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Lake Gentau reflecting the Pic du Midi d'Ossau (Pyr\u00e9n\u00e9es-Atlantiques, France).",
+        "creator": "Myrabella",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=11263585",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-28/picture-1"
+    },
+    {
+      "id": "da6b38e60263ec1a",
+      "title": "Lepidoptera",
+      "subtitle": "Garden Life \u2022 747 shaped regions \u2022 119 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Lepidoptera",
+        "creator": "lwolfartist",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=134035327",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-28/picture-2"
+    },
+    {
+      "id": "f23fc6657ce573ba",
+      "title": "Storelvi with Austerdalen (right) and Langedalen (left), Sogn og Fjord",
+      "subtitle": "Countryside \u2022 742 shaped regions \u2022 116 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "Storelvi with Austerdalen (right) and Langedalen (left), Sogn og Fjordane, Norway",
+        "creator": "J\u00f6rg Hempel",
+        "license": "CC BY-SA 3.0 DE",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/?curid=34838443",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-28/picture-3"
+    },
+    {
+      "id": "c454324c2412fdef",
+      "title": "Bamboo ( Bambuseae ) . Botanical garden . Sukhumi , Abkhazia .",
+      "subtitle": "Nature \u2022 686 shaped regions \u2022 119 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "Bamboo ( Bambuseae ) . Botanical garden . Sukhumi , Abkhazia .",
+        "creator": "Hons084",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=37827590",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-28/picture-4"
+    },
+    {
+      "id": "eb5adc5b0990af83",
+      "title": "View from the Hypoberg to the South. Because of the alpine f\u00f6hn the al",
+      "subtitle": "Nature \u2022 767 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "View from the Hypoberg to the South. Because of the alpine f\u00f6hn the alps including the Zugspitze are visible. In the foreground are the Pond Poschingen, the Mittlere-Isar-Kanal, the heat power plant Munich North, the transmitter of BR in Freimann and the church St. Valentin in Unterf\u00f6hring. Furthermore numerous churches of Munich are visible. Among them the Frauenkirche, Theatine Church and St. Ludwig.",
+        "creator": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=105173827",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-28/picture-5"
+    }
+  ]
+}
