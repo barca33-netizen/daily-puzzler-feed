@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T00:05:00Z",
+  "pictures": [
+    {
+      "id": "ae87ae4eb50d9b52",
+      "title": "Bellevalia desertorum Eig & Feinbrun, Beer Sheba, Israel, January 25, ",
+      "subtitle": "Garden Life \u2022 741 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Bellevalia desertorum Eig & Feinbrun, Beer Sheba, Israel, January 25, 2012.",
+        "creator": "Gideon Pisanty ( Gidip ) \u05d2\u05d3\u05e2\u05d5\u05df \u05e4\u05d9\u05d6\u05e0\u05d8\u05d9",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=18176213",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-29/picture-1"
+    },
+    {
+      "id": "61380cf9aa6462f8",
+      "title": "This is a photo of a natural heritage site in Latvia, id:",
+      "subtitle": "Nature \u2022 778 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "This is a photo of a natural heritage site in Latvia, id:",
+        "creator": "Karlis Ustups",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=68927070",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-29/picture-2"
+    },
+    {
+      "id": "9b317bf4cc6852c9",
+      "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u30af\u30e2\u30b6\u30eb\u5cf6",
+      "subtitle": "Woodland Scene \u2022 718 shaped regions \u2022 118 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "\u6d77\u306e\u4e2d\u9053\u6d77\u6d5c\u516c\u5712\u30fb\u52d5\u7269\u306e\u68ee\u306e\u30af\u30e2\u30b6\u30eb\u5cf6",
+        "creator": "\u305d\u3089\u307f\u307f (Soramimi)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=40018353",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-29/picture-3"
+    },
+    {
+      "id": "63c3503ea68861cf",
+      "title": "View from the Hypoberg to the South. Because of the alpine f\u00f6hn the al",
+      "subtitle": "Nature \u2022 767 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "View from the Hypoberg to the South. Because of the alpine f\u00f6hn the alps including the Zugspitze are visible. In the foreground are the Pond Poschingen, the Mittlere-Isar-Kanal, the heat power plant Munich North, the transmitter of BR in Freimann and the church St. Valentin in Unterf\u00f6hring. Furthermore numerous churches of Munich are visible. Among them the Frauenkirche, Theatine Church and St. Ludwig.",
+        "creator": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=105173827",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-29/picture-4"
+    },
+    {
+      "id": "0aa48ebd875c6fd6",
+      "title": "File:Rubens workshop - Lion and Leopard hunt.jpg",
+      "subtitle": "Big Cats \u2022 735 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "File:Rubens workshop - Lion and Leopard hunt.jpg",
+        "creator": "After Peter Paul Rubens",
+        "license": "PUBLIC DOMAIN",
+        "licenseUrl": "",
+        "pageUrl": "https://commons.wikimedia.org/?curid=195894426",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-29/picture-5"
+    }
+  ]
+}
