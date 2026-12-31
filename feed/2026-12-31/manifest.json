@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T00:05:00Z",
+  "pictures": [
+    {
+      "id": "62217f03d49564ef",
+      "title": "Mid Devon : Countryside Farm animals in a field in what can only be de",
+      "subtitle": "Countryside \u2022 747 shaped regions \u2022 119 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Mid Devon : Countryside Farm animals in a field in what can only be described as - the sticks.",
+        "creator": "Lewis Clarke",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=13902591",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-31/picture-1"
+    },
+    {
+      "id": "e0b4676baa8c8ea7",
+      "title": "View from the Hypoberg to the South. Because of the alpine f\u00f6hn the al",
+      "subtitle": "Nature \u2022 767 shaped regions \u2022 120 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "View from the Hypoberg to the South. Because of the alpine f\u00f6hn the alps including the Zugspitze are visible. In the foreground are the Pond Poschingen, the Mittlere-Isar-Kanal, the heat power plant Munich North, the transmitter of BR in Freimann and the church St. Valentin in Unterf\u00f6hring. Furthermore numerous churches of Munich are visible. Among them the Frauenkirche, Theatine Church and St. Ludwig.",
+        "creator": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=105173827",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-31/picture-2"
+    },
+    {
+      "id": "ee769da2a2caad08",
+      "title": "This file was uploaded with Commonist . For\u00eat du lac du Malsaucy (sous",
+      "subtitle": "Nature \u2022 698 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "This file was uploaded with Commonist . For\u00eat du lac du Malsaucy (sous le clair de Lune).",
+        "creator": "Thomas Bresson",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=30607929",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-31/picture-3"
+    },
+    {
+      "id": "d1e71a68c9102b66",
+      "title": "The Wild Boar ( Sus scrofa ) is the wild ancestor of the domestic pig.",
+      "subtitle": "Wildlife Portrait \u2022 766 shaped regions \u2022 120 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "The Wild Boar ( Sus scrofa ) is the wild ancestor of the domestic pig. As shown in his natural habitat.",
+        "creator": "Richard Bartz, Munich Makro Freak",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "pageUrl": "https://commons.wikimedia.org/?curid=2142197",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-31/picture-4"
+    },
+    {
+      "id": "33c0dd7483c56b05",
+      "title": "Butterfly",
+      "subtitle": "Garden Life \u2022 638 shaped regions \u2022 118 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "Butterfly",
+        "creator": "Mike's Birds from Riverside, CA, US",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=81465495",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2026-12-31/picture-5"
+    }
+  ]
+}
