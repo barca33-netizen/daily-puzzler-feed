@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T00:05:00Z",
+  "pictures": [
+    {
+      "id": "8d2b0ac9bd6393dd",
+      "title": "Butterfly",
+      "subtitle": "Garden Life \u2022 702 shaped regions \u2022 120 colours",
+      "path": "picture-1",
+      "source": {
+        "title": "Butterfly",
+        "creator": "Mike's Birds from Riverside, CA, US",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=81465499",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2027-01-02/picture-1"
+    },
+    {
+      "id": "a8a816512f9e6244",
+      "title": "Wildlife photographers wearing a ghillie suit looking for red deers in",
+      "subtitle": "Wildlife Portrait \u2022 663 shaped regions \u2022 119 colours",
+      "path": "picture-2",
+      "source": {
+        "title": "Wildlife photographers wearing a ghillie suit looking for red deers in the Aletsch Forest Nature Reserve. Some wild animals (such as red deers) are very difficult to approach without disturbing them, which sometimes leads some wildlife photographers to wear a ghillie suit when they go in search of them. By remaining undetected, wildlife photographers can observe animal behaviour that would otherwise not be observable if the animal would have had knowledge of human presence. Image set number 4 out of 6.",
+        "creator": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=142045362",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2027-01-02/picture-2"
+    },
+    {
+      "id": "7dc418e3a338f5da",
+      "title": "This is a photography of protected area with CRFOP ID",
+      "subtitle": "Woodland Scene \u2022 767 shaped regions \u2022 120 colours",
+      "path": "picture-3",
+      "source": {
+        "title": "This is a photography of protected area with CRFOP ID",
+        "creator": "Pudelek",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=72815796",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2027-01-02/picture-3"
+    },
+    {
+      "id": "29d46134d9ab4444",
+      "title": "A farm in sunlight at the base of Catoctin Mountain between Thurmont a",
+      "subtitle": "Mountain Wildlife \u2022 761 shaped regions \u2022 114 colours",
+      "path": "picture-4",
+      "source": {
+        "title": "A farm in sunlight at the base of Catoctin Mountain between Thurmont and Emmitsburg, Maryland, USA. There is snow on the higher mountain in the background. Camp David is on the summit of that mountain.",
+        "creator": "Acroterion",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=128137973",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2027-01-02/picture-4"
+    },
+    {
+      "id": "072d656e37258188",
+      "title": "This file was uploaded with Commonist . For\u00eat du lac du Malsaucy (sous",
+      "subtitle": "Nature \u2022 698 shaped regions \u2022 120 colours",
+      "path": "picture-5",
+      "source": {
+        "title": "This file was uploaded with Commonist . For\u00eat du lac du Malsaucy (sous le clair de Lune).",
+        "creator": "Thomas Bresson",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/?curid=30607929",
+        "provider": "Wikimedia Commons"
+      },
+      "baseUrl": "https://raw.githubusercontent.com/barca33-netizen/daily-puzzler-feed/main/feed/2027-01-02/picture-5"
+    }
+  ]
+}
